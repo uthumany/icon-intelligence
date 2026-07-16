@@ -1,0 +1,17 @@
+.github/
+test/
+tests/
+docs/
+svg_files/
+*.md
+!README.md
+icons-by-category.json
+svgrepo-by-category.json
+.gitignore
+.editorconfig
+.eslintrc.json
+jsconfig.json
+coverage/
+.nyc_output/
+*.tgz
+.DS_Store

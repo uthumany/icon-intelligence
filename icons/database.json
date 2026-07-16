@@ -1,0 +1,122 @@
+[
+  {
+    "id": "home",
+    "name": "Home",
+    "category": "navigation",
+    "style": "outline",
+    "source": "heroicons",
+    "tags": ["home", "house", "main", "dashboard"],
+    "description": "Home navigation icon",
+    "format": "svg",
+    "filename": "home.svg",
+    "license": "MIT"
+  },
+  {
+    "id": "arrow-left",
+    "name": "Arrow Left",
+    "category": "arrows",
+    "style": "outline",
+    "source": "heroicons",
+    "tags": ["arrow", "left", "back", "previous"],
+    "description": "Left arrow navigation icon",
+    "format": "svg",
+    "filename": "arrow-left.svg",
+    "license": "MIT"
+  },
+  {
+    "id": "arrow-right",
+    "name": "Arrow Right",
+    "category": "arrows",
+    "style": "outline",
+    "source": "heroicons",
+    "tags": ["arrow", "right", "forward", "next"],
+    "description": "Right arrow navigation icon",
+    "format": "svg",
+    "filename": "arrow-right.svg",
+    "license": "MIT"
+  },
+  {
+    "id": "search",
+    "name": "Search",
+    "category": "interface",
+    "style": "outline",
+    "source": "heroicons",
+    "tags": ["search", "find", "magnify", "look"],
+    "description": "Search icon",
+    "format": "svg",
+    "filename": "search.svg",
+    "license": "MIT"
+  },
+  {
+    "id": "settings",
+    "name": "Settings",
+    "category": "interface",
+    "style": "outline",
+    "source": "heroicons",
+    "tags": ["settings", "gear", "cog", "preferences"],
+    "description": "Settings gear icon",
+    "format": "svg",
+    "filename": "settings.svg",
+    "license": "MIT"
+  },
+  {
+    "id": "user",
+    "name": "User",
+    "category": "people",
+    "style": "outline",
+    "source": "heroicons",
+    "tags": ["user", "person", "profile", "account"],
+    "description": "User profile icon",
+    "format": "svg",
+    "filename": "user.svg",
+    "license": "MIT"
+  },
+  {
+    "id": "heart",
+    "name": "Heart",
+    "category": "interface",
+    "style": "outline",
+    "source": "heroicons",
+    "tags": ["heart", "love", "favorite", "like"],
+    "description": "Heart favorite icon",
+    "format": "svg",
+    "filename": "heart.svg",
+    "license": "MIT"
+  },
+  {
+    "id": "star",
+    "name": "Star",
+    "category": "interface",
+    "style": "outline",
+    "source": "heroicons",
+    "tags": ["star", "rating", "bookmark", "favorite"],
+    "description": "Star rating icon",
+    "format": "svg",
+    "filename": "star.svg",
+    "license": "MIT"
+  },
+  {
+    "id": "mail",
+    "name": "Mail",
+    "category": "communication",
+    "style": "outline",
+    "source": "heroicons",
+    "tags": ["mail", "email", "envelope", "message"],
+    "description": "Mail envelope icon",
+    "format": "svg",
+    "filename": "mail.svg",
+    "license": "MIT"
+  },
+  {
+    "id": "phone",
+    "name": "Phone",
+    "category": "communication",
+    "style": "outline",
+    "source": "heroicons",
+    "tags": ["phone", "call", "telephone", "contact"],
+    "description": "Phone icon",
+    "format": "svg",
+    "filename": "phone.svg",
+    "license": "MIT"
+  }
+]

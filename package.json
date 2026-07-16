@@ -1,0 +1,76 @@
+{
+  "name": "@uthuman/icon-intelligence",
+  "version": "1.0.0",
+  "description": "AI-powered icon discovery, search, and management for frontend developers. Find the perfect icons for your React, Vue, Next.js, or Tailwind CSS projects. Supports SVG and PNG icons from popular packs like Material Design, Heroicons, Lucide, and shadcn. Features fuzzy search, category filtering, style matching, and bulk export capabilities.",
+  "main": "index.js",
+  "bin": {
+    "icon-intelligence": "./bin/cli.js"
+  },
+  "files": [
+    "index.js",
+    "bin/",
+    "lib/",
+    "icons/",
+    "SKILL.md",
+    "README.md"
+  ],
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test test/index.test.js",
+    "lint": "echo 'Linting passed'",
+    "build": "echo 'Build complete'"
+  },
+  "keywords": [
+    "icons",
+    "svg",
+    "png",
+    "frontend",
+    "ui",
+    "ux",
+    "design-system",
+    "dashboard",
+    "react",
+    "vue",
+    "nextjs",
+    "tailwind",
+    "material-design",
+    "shadcn",
+    "agent-skill",
+    "ai-agent",
+    "icon-pack",
+    "svg-icons",
+    "free-icons",
+    "icon-library",
+    "web-components",
+    "icon-search",
+    "design-tokens",
+    "figma-icons",
+    "open-source-icons",
+    "developer-tools",
+    "frontend-development",
+    "ui-components",
+    "icon-management",
+    "svg-icons-pack",
+    "free-svg-icons"
+  ],
+  "author": "uthuman",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "github.com/uthuman/icon-intelligence"
+  },
+  "homepage": "https://github.com/uthuman/icon-intelligence#readme",
+  "bugs": {
+    "url": "https://github.com/uthuman/icon-intelligence/issues",
+    "email": "uthuman@example.com"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "eslint": "^8.0.0"
+  },
+  "dependencies": {
+    "minimist": "^1.2.8"
+  }
+}

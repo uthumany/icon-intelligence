@@ -1,47 +1,87 @@
-## Description
+## 📋 Description
 
-<!-- A brief description of the changes in this PR -->
+**Please include a summary of the changes and the related issue.**
 
-## Type of Change
+Fixes # (issue)
 
-- [ ] Bug fix (non-breaking change that fixes an issue)
-- [ ] New feature (non-breaking change that adds functionality)
-- [ ] Breaking change (fix or feature that would cause existing functionality to change)
-- [ ] Documentation update
-- [ ] Icon database update (new icons, categories, or styles)
-- [ ] Performance improvement
-- [ ] Code refactoring
+## 🔄 Type of Change
 
-## Related Issues
+**Please delete options that are not relevant.**
 
-<!-- Link to related issues: Fixes #123, Closes #456 -->
+- [ ] 🐛 Bug fix (non-breaking change which fixes an issue)
+- [ ] ✨ New feature (non-breaking change which adds functionality)
+- [ ] 💥 Breaking change (fix or feature that would cause existing functionality to not work as expected)
+- [ ] 📖 Documentation update
+- [ ] 🎨 New icon addition
+- [ ] 🎨 Icon update/modification
+- [ ] ♻️ Code refactor
+- [ ] ⚡ Performance improvement
+- [ ] 🧪 Test addition/update
+- [ ] 🔧 Build/CI configuration
 
-## Checklist
+## 🧪 Testing
 
-- [ ] My code follows the project's code style
-- [ ] I have added/updated tests that prove my fix/feature works
-- [ ] All new and existing tests pass (`npm test`)
-- [ ] I have updated the documentation accordingly
-- [ ] I have added an entry to CHANGELOG.md (if applicable)
-- [ ] My changes do not generate new warnings
+**Please describe the tests that you ran to verify your changes.**
 
-## Testing
+- [ ] Unit tests pass (`npm test`)
+- [ ] Integration tests pass
+- [ ] Manual testing performed
+- [ ] All existing tests still pass
 
-<!-- Describe how you tested your changes -->
+**Test Configuration:**
+- Node.js version: [e.g., 20.11.0]
+- OS: [e.g., macOS 14.3, Ubuntu 22.04]
 
-```bash
-npm test
-```
+## 📸 Screenshots
 
-## Screenshots (if applicable)
+**If applicable, add screenshots to show the changes.**
 
-<!-- Add screenshots for UI-related changes -->
+## 📝 Checklist
 
-## Icon Contributions
+**Please check all that apply:**
 
-If contributing new icons:
-- [ ] Icons are in SVG format
-- [ ] Icons are optimized (no unnecessary metadata)
-- [ ] Icons have consistent sizing (viewBox)
-- [ ] Icons are properly categorized
-- [ ] License information is included
+- [ ] My code follows the [code style guidelines](CONTRIBUTING.md#code-style-guidelines)
+- [ ] I have performed a self-review of my code
+- [ ] I have commented my code, particularly in hard-to-understand areas
+- [ ] I have made corresponding changes to the documentation
+- [ ] My changes generate no new warnings
+- [ ] I have added tests that prove my fix is effective or that my feature works
+- [ ] New and existing unit tests pass locally with my changes
+- [ ] Any dependent changes have been merged and published
+
+## 🎨 Icon Contribution Checklist
+
+**If adding new icons, please check:**
+
+- [ ] SVG follows the [icon guidelines](CONTRIBUTING.md#icon-contribution-guidelines)
+- [ ] ViewBox is set to `0 0 24 24`
+- [ ] Stroke is set to `currentColor`
+- [ ] Icon is optimized with SVGO
+- [ ] Metadata added to `registry.json`
+- [ ] All style variants generated (outline, filled, duotone)
+- [ ] Screenshots of all variants included
+
+## 📖 Related Documentation
+
+**If applicable, link to relevant documentation:**
+
+- [API Reference](README.md#api-reference)
+- [Contributing Guide](CONTRIBUTING.md)
+- [Icon Guidelines](CONTRIBUTING.md#icon-contribution-guidelines)
+
+## 🔍 Additional Notes
+
+**Add any additional notes about the PR here:**
+
+## 📊 Impact
+
+**Describe the impact of this change:**
+
+- [ ] No breaking changes
+- [ ] Breaking changes (documented in description)
+- [ ] Performance impact (describe below)
+- [ ] Security impact (describe below)
+
+**Performance Impact:**
+
+**Security Impact:**

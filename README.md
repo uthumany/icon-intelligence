@@ -5,40 +5,40 @@ AI-powered icon discovery, search, and management for frontend developers.
 ## Installation
 
 ```bash
-npm install @uthuman/@uthuman/icon-intelligence
+npm install @uthuman/icon-intelligence
 ```
 
 ## CLI Usage
 
 ```bash
 # Search icons
-@uthuman/icon-intelligence search arrow
-@uthuman/icon-intelligence search home --category navigation --limit 10
+icon-intelligence search arrow
+icon-intelligence search home --category navigation --limit 10
 
 # List available options
-@uthuman/icon-intelligence list categories
-@uthuman/icon-intelligence list styles
-@uthuman/icon-intelligence list packs
+icon-intelligence list categories
+icon-intelligence list styles
+icon-intelligence list packs
 
 # View statistics
-@uthuman/icon-intelligence stats
+icon-intelligence stats
 
 # Get random icons
-@uthuman/icon-intelligence random 5
+icon-intelligence random 5
 
 # Get icon details
-@uthuman/icon-intelligence get arrow-left
+icon-intelligence get arrow-left
 
 # Export icons
-@uthuman/icon-intelligence export json
-@uthuman/icon-intelligence export csv --output icons.csv
-@uthuman/icon-intelligence export markdown
+icon-intelligence export json
+icon-intelligence export csv --output icons.csv
+icon-intelligence export markdown
 ```
 
 ## Programmatic API
 
 ```javascript
-const iconIntel = require('@uthuman/@uthuman/icon-intelligence');
+const iconIntel = require('@uthuman/icon-intelligence');
 
 // Search icons
 const results = iconIntel.search('arrow', { limit: 10 });

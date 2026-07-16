@@ -1,50 +1,74 @@
 ---
-name: Icon Request
-about: Request new icons to be added to the database
-title: '[ICON] '
+name: 🎨 Icon Request
+about: Request new icons to be added to Icon Intelligence
+title: "[ICON] "
 labels: icon-request
-assignees: uthumany
+assignees: uthuman
 ---
 
 ## 🎨 Icon Request
 
-### What icons do you need?
+**Request new icons to be added to the Icon Intelligence library.**
 
-<!-- List the specific icon names you'd like added -->
+## 📋 Icon Details
 
-- [ ] icon-name-1
-- [ ] icon-name-2
-- [ ] icon-name-3
+**Please provide details about the icon(s) you'd like:**
 
-### Category
+### Icon 1
+- **Name:** [e.g., "shopping-bag"]
+- **Description:** [e.g., "A shopping bag icon for e-commerce"]
+- **Category:** [e.g., "e-commerce"]
+- **Use Case:** [e.g., "Shopping cart button, product pages"]
+- **Style:** [outline / filled / duotone / multicolor / all]
 
-What category should these icons belong to?
+### Icon 2
+- **Name:** [e.g., "qr-code"]
+- **Description:** [e.g., "A QR code icon for scanning"]
+- **Category:** [e.g., "technology"]
+- **Use Case:** [e.g., "QR code scanning, mobile payments"]
+- **Style:** [outline / filled / duotone / multicolor / all]
 
-### Style Preference
+### Icon 3
+- **Name:** [e.g., "podcast"]
+- **Description:** [e.g., "A podcast icon for audio content"]
+- **Category:** [e.g., "media-playback"]
+- **Use Case:** [e.g., "Podcast links, audio players"]
+- **Style:** [outline / filled / duotone / multicolor / all]
 
-- [ ] Multicolor (colored)
-- [ ] Monocolor (single color)
-- [ ] Duotone
-- [ ] Outline
-- [ ] Filled
-- [ ] Flat
-- [ ] 3D
-- [ ] Emoji
-- [ ] Gradient
+## 🎯 Use Case
 
-### Use Case
+**Describe how you would use these icons:**
 
-Describe what you'll use these icons for (dashboard, mobile app, landing page, etc.)
+- **Framework:** [e.g., React, Vue, Next.js]
+- **Context:** [e.g., "Navigation bar, product cards, social links"]
+- **Size:** [e.g., "24px, 32px, 48px"]
 
-### Reference Links
+## 📸 Reference Images
 
-<!-- Links to existing icons you'd like us to match in style -->
+**If possible, provide reference images or sketches:**
 
-- [Example icon 1](https://example.com/icon1)
-- [Example icon 2](https://example.com/icon2)
+[Drag and drop images here or paste URLs]
 
-### Priority
+## 🔗 Similar Icons
 
-- [ ] Nice to have
-- [ ] Important for my project
-- [ ] Blocking my work
+**Are there similar icons already in the library?**
+
+- [ ] Yes, similar to: [icon name]
+- [ ] No, this is a new concept
+
+## 📊 Priority
+
+**How important is this icon request?**
+
+- [ ] Critical - Blocking my project
+- [ ] High - Would significantly improve my project
+- [ ] Medium - Nice to have
+- [ ] Low - Just a suggestion
+
+## ✅ Checklist
+
+- [ ] I have searched existing icons to ensure this doesn't already exist
+- [ ] I have searched existing icon requests to avoid duplicates
+- [ ] I have provided a clear description and use case
+- [ ] I have specified the desired style(s)
+- [ ] I have provided reference images if possible

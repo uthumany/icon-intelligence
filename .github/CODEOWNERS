@@ -1,2 +1,24 @@
 # Default code owners for the repository
-* @uthumany
+# These owners will be automatically requested for review
+# when someone opens a pull request.
+
+# Global owners
+* @uthuman
+
+# Documentation
+*.md @uthuman
+docs/ @uthuman
+
+# Source code
+src/ @uthuman
+src/icons/ @uthuman
+
+# Configuration
+package.json @uthuman
+tsconfig.json @uthuman
+
+# GitHub templates
+.github/ @uthuman
+
+# Tests
+tests/ @uthuman

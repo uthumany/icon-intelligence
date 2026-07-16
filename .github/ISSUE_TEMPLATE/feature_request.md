@@ -1,41 +1,65 @@
 ---
-name: Feature Request
+name: 💡 Feature Request
 about: Suggest a new feature for Icon Intelligence
-title: '[FEATURE] '
+title: "[FEATURE] "
 labels: enhancement
-assignees: uthumany
+assignees: uthuman
 ---
 
-## 🚀 Feature Description
+## 💡 Feature Description
 
-A clear and concise description of the feature you'd like.
+**A clear and concise description of the feature you'd like.**
 
-## 💡 Motivation
+## 🎯 Problem Statement
 
-Why is this feature important? What problem does it solve?
+**What problem does this feature solve? Why is it needed?**
 
 ## 📋 Proposed Solution
 
-Describe how you'd like this feature to work.
+**Describe the solution you'd like:**
+
+```typescript
+// Example API usage
+import { newFeature } from "icon-intelligence";
+
+const result = newFeature(parameters);
+```
 
 ## 🔄 Alternatives Considered
 
-Any alternative solutions or features you've considered.
+**Describe any alternative solutions or features you've considered:**
 
-## 📸 Mockups
+## 📖 Use Cases
 
-If applicable, add mockups or examples.
+**Who would benefit from this feature and how?**
 
-## 🎯 Use Case
+- **Use Case 1:** [Description]
+- **Use Case 2:** [Description]
+- **Use Case 3:** [Description]
 
-Describe a specific use case where this feature would be helpful.
+## 🎨 Mockups/Examples
 
-## 🏷️ Category
+**If applicable, add mockups, screenshots, or code examples:**
 
-- [ ] Icon database (new icons, categories, styles)
-- [ ] Search & filtering
-- [ ] CLI improvements
-- [ ] API enhancements
-- [ ] Documentation
-- [ ] Performance
-- [ ] Other
+## 📊 Impact
+
+**How would this feature impact the library?**
+
+- [ ] New functionality (non-breaking)
+- [ ] Enhancement to existing functionality
+- [ ] Performance improvement
+- [ ] Documentation improvement
+- [ ] New icon category
+- [ ] New framework support
+- [ ] New AI agent integration
+
+## 🔗 Related Issues
+
+**Link any related issues or discussions:**
+
+## ✅ Checklist
+
+- [ ] I have searched existing issues to avoid duplicates
+- [ ] I have clearly described the problem this feature solves
+- [ ] I have provided use cases for this feature
+- [ ] I have considered alternative solutions

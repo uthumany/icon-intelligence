@@ -3,7 +3,23 @@
 
 const pkg = require('../package.json');
 const api = require('../index');
-const { toCSV, toMarkdown, toJSON } = require('../lib/exporter');
+const exporter = require('../lib/exporter');
+const toJSON = exporter.toJson;
+const toCSV = exporter.toCsv;
+const toMarkdown = exporter.toMarkdown;
+
+/**
+ * @private Parse a numeric CLI option and validate it is a non-negative integer.
+ */
+function parseCount(name, value, fallback, min = 0) {
+  if (value === undefined || value === null) return fallback;
+  const n = Number(value);
+  if (!Number.isFinite(n) || !Number.isInteger(n) || n < min) {
+    error(`${name} must be an integer >= ${min}, got "${value}"`);
+    process.exit(1);
+  }
+  return n;
+}
 
 // ANSI colors
 const C = {
@@ -20,6 +36,13 @@ const C = {
   bgBlue: '\x1b[44m',
 };
 
+// Only emit ANSI color codes when writing to an actual terminal;
+// scripts and tests capture plain text.
+const colorize = process.stdout.isTTY;
+if (!colorize) {
+  // Strip all ANSI codes for non-TTY output (pipes, CI logs, test captures).
+  for (const key of Object.keys(C)) C[key] = '';
+}
 function print(text) { process.stdout.write(text + '\n'); }
 function header(text) { print(`${C.bold}${C.cyan}${text}${C.reset}`); }
 function info(text) { print(`${C.dim}${text}${C.reset}`); }
@@ -29,18 +52,21 @@ function warn(text) { print(`${C.yellow}⚠ ${text}${C.reset}`); }
 
 function showHelp() {
   print(`
-${C.bold}${C.cyan}🎨 Icon Intelligence${C.reset} ${C.dim}v${pkg.version}${C.reset} — ${C.white}10,000+ Free SVG & PNG Icons${C.reset}
+${C.bold}${C.cyan}🎨 Icon Intelligence${C.reset} ${C.dim}v${pkg.version}${C.reset} — ${C.white}~9,800 Free SVG & PNG Icons${C.reset}
 
 ${C.bold}USAGE:${C.reset}
   ${C.green}icon-intelligence${C.reset} <command> [options]
 
 ${C.bold}COMMANDS:${C.reset}
   ${C.yellow}search${C.reset} <query>              Search icons by name, category, or keyword
-    ${C.dim}--category <cat>           Filter by category
-    --style <style>            Filter by style (multicolor, emoji, duotone, etc.)
+    ${C.dim}    --category <cat>           Filter by category
+
+    --style <style>            Filter by style (outline, filled, duotone, flat, multicolor, etc.)
     --source <source>          Filter by source (svgrepo, iconarchive, icon-icons)
+    --tag <tag>                Filter by tag
     --type <type>              Filter by type (svg, png)
     --limit <n>                Max results (default: 20)
+    --offset <n>               Pagination offset (default: 0)
     --json                     Output as JSON${C.reset}
 
   ${C.yellow}get${C.reset} <name>                 Get detailed info about a specific icon
@@ -75,7 +101,7 @@ ${C.bold}NPM:${C.reset}
   ${C.dim}$ npx icon-intelligence stats${C.reset}
 
 ${C.bold}MORE:${C.reset}
-  ${C.dim}https://github.com/uthuman/icon-intelligence${C.reset}
+  ${C.dim}https://github.com/uthumany/icon-intelligence${C.reset}
 `);
 }
 
@@ -84,12 +110,12 @@ function renderTable(items, columns) {
   for (const col of columns) {
     widths[col.key] = Math.max(
       col.label.length,
-      ...items.map(i => String(i[col.key] || '').substring(0, col.max || 40).length)
+      ...items.map(i => String(i[col.key] || '').substring(0, col.max || 40).length),
     );
   }
   // Header
   const headerLine = columns.map(col =>
-    col.label.padEnd(widths[col.key])
+    col.label.padEnd(widths[col.key]),
   ).join('  ');
   print(`${C.bold}${headerLine}${C.reset}`);
   print(columns.map(col => '─'.repeat(widths[col.key])).join('──'));
@@ -117,8 +143,10 @@ function cmdSearch(args) {
     category: args.category,
     style: args.style,
     source: args.source,
+    tag: args.tag,
     type: args.type,
-    limit: parseInt(args.limit) || 20,
+    limit: parseCount('limit', args.limit ? parseInt(args.limit) : undefined, 20, 0),
+    offset: parseCount('offset', args.offset ? parseInt(args.offset) : undefined, 0, 0),
   });
 
   if (args.json) {
@@ -224,15 +252,15 @@ function cmdStats() {
   }
   print('');
   header('  Top 10 Categories:');
-  const topCats = Object.entries(stats.breakdown.topCategories).slice(0, 10);
-  for (const [cat, count] of topCats) {
+  const topCats = Array.isArray(stats.breakdown.topCategories) ? stats.breakdown.topCategories : Object.entries(stats.breakdown.topCategories).slice(0, 10);
+  for (const { category: cat, count } of topCats) {
     const bar = '█'.repeat(Math.round(count / stats.total * 40));
     print(`    ${cat.padEnd(20)} ${String(count).padStart(5)} ${C.cyan}${bar}${C.reset}`);
   }
 }
 
-function cmdRandom(args) {
-  const count = parseInt(args._[0]) || 5;
+function cmdRandom(args, neg) {
+  const count = parseCount('count', args._[0] ? parseInt(args._[0]) : (neg[0] === undefined ? undefined : neg[0]), 5, 1);
   const icons = api.getRandom(count);
   header(`🎲 Random Icons (${count})`);
   print('');
@@ -271,7 +299,23 @@ function cmdExport(args) {
 // ─── Main ───
 
 const args = require('minimist')(process.argv.slice(2));
-const command = args._[0];
+
+// minimist treats negative numbers (e.g. `random -1`) as boolean flags, so
+// re-scan the raw argv for negative integer positional arguments when the
+// positional count is expected (random, list limits are not positional).
+function collectNegativePositionals(rawArgs) {
+  const found = [];
+  for (let i = 0; i < rawArgs.length; i++) {
+    const a = rawArgs[i];
+    if (/^-(?!-)([0-9]+)$/.test(a)) found.push(parseInt(a, 10));
+  }
+  return found;
+}
+const negativePositionals = collectNegativePositionals(process.argv.slice(2));
+const command =
+  (args.version || args.v) ? 'version' :
+  (args.help || args.h) ? 'help' :
+  args._[0] || null;
 
 // Remove command from positional args for sub-commands
 args._ = args._.slice(1);
@@ -281,7 +325,7 @@ switch (command) {
   case 'get': case 'g': case 'info': cmdGet(args); break;
   case 'list': case 'ls': cmdList(args); break;
   case 'stats': case 'stat': cmdStats(); break;
-  case 'random': case 'rand': case 'r': cmdRandom(args); break;
+  case 'random': case 'rand': case 'r': cmdRandom(args, negativePositionals); break;
   case 'export': case 'exp': case 'e': cmdExport(args); break;
   case 'help': case '--help': case '-h': showHelp(); break;
   case 'version': case '--version': case '-v': print(pkg.version); break;

@@ -46,7 +46,7 @@ icon-intelligence export csv --output icons.csv
 ### Programmatic API
 
 ```javascript
-const iconIntel = require('@uthuman/icon-intelligence');
+const iconIntel = require('icon-intelligence');
 
 // Search
 const results = iconIntel.search('arrow', { limit: 10 });
@@ -67,7 +67,7 @@ const random = iconIntel.getRandom(5);
 ### React Components
 
 ```jsx
-import { search } from '@uthuman/icon-intelligence';
+import { search } from 'icon-intelligence';
 
 function IconSearch({ query }) {
   const results = search(query, { limit: 20 });
@@ -95,7 +95,7 @@ function IconSearch({ query }) {
 </template>
 
 <script>
-import { search } from '@uthuman/icon-intelligence';
+import { search } from 'icon-intelligence';
 
 export default {
   data() {

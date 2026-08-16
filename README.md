@@ -5,7 +5,7 @@ AI-powered icon discovery, search, and management for frontend developers.
 ## Installation
 
 ```bash
-npm install @uthuman/icon-intelligence
+npm install icon-intelligence
 ```
 
 ## CLI Usage
@@ -37,8 +37,14 @@ icon-intelligence export markdown
 
 ## Programmatic API
 
+All icon records follow a unified **schema v2** produced by the bundled
+data-normalization pipeline (`npm run normalize`): every record carries
+`id`, `name`, `category`, `style` (canonical vocabulary), `type`,
+`source`, `pack`, `tags[]`, `license`, `license_url`, `local_path`,
+`content_hash`, and `quality_flags`.
+
 ```javascript
-const iconIntel = require('@uthuman/icon-intelligence');
+const iconIntel = require('icon-intelligence');
 
 // Search icons
 const results = iconIntel.search('arrow', { limit: 10 });
@@ -71,7 +77,9 @@ Search icons with fuzzy matching.
 
 **Options:**
 - `category` - Filter by category
-- `style` - Filter by style (outline, solid, filled)
+- `style` - Filter by style (outline, filled, duotone, flat, multicolor, ...)
+- `tag` - Filter by tag
+- `type` - Filter by type (`svg` or `png`)
 - `source` - Filter by source pack
 - `limit` - Max results (default: 20)
 - `offset` - Pagination offset
@@ -97,9 +105,6 @@ Get random icons.
 ### getByPack(pack)
 Get icons by pack name.
 
-### getSvgPath(name)
-Get local SVG file path.
-
 ### listCategories()
 List all categories.
 
@@ -107,17 +112,28 @@ List all categories.
 List all styles.
 
 ### listPacks()
-List all icon packs.
+List all icon packs (alias of `listSources()`).
 
-## Supported Icon Packs
+### filterByTag(tag)
+Filter icons by tag.
 
-- Heroicons
-- Lucide
-- Material Design
-- Feather Icons
-- Bootstrap Icons
-- Font Awesome
+### getSvgPath(name)
+Returns the absolute path to the bundled local file for a named icon, or
+`null` when the icon has no local copy. Uses the verified icon-to-file
+mapping produced by the normalization pipeline.
+
+## Supported Sources
+
+Icons are bundled from three open directories:
+
+- **SVGRepo** (`svgrepo`) — ~4,360 SVG icons across ~1,000 collections
+- **IconArchive** (`iconarchive`) — ~2,000 PNG icons
+- **Icon-Icons** (`icon-icons`) — ~3,460 PNG icons
+
+Use `icon-intelligence list packs` to see every bundled collection. Note
+that per-icon licenses vary by source (see the bundled icon metadata);
+this package itself is MIT.
 
 ## License
 
-MIT © uthuman
+MIT © uthumany

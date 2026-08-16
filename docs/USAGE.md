@@ -1012,5 +1012,5 @@ app.listen(3000, () => {
 
 - 📖 [API Reference](../README.md#api-reference) — Complete API documentation
 - 🤝 [Contributing](../CONTRIBUTING.md) — Help improve Icon Intelligence
-- 🐛 [Report Issues](https://github.com/uthuman/icon-intelligence/issues) — Found a bug?
-- 💬 [Discussions](https://github.com/uthuman/icon-intelligence/discussions) — Ask questions
+- 🐛 [Report Issues](https://github.com/uthumany/icon-intelligence/issues) — Found a bug?
+- 💬 [Discussions](https://github.com/uthumany/icon-intelligence/discussions) — Ask questions

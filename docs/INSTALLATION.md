@@ -4,62 +4,62 @@
 
 ### npm
 ```bash
-npm install @uthuman/icon-intelligence
+npm install icon-intelligence
 ```
 
 ### yarn
 ```bash
-yarn add @uthuman/icon-intelligence
+yarn add icon-intelligence
 ```
 
 ### pnpm
 ```bash
-pnpm add @uthuman/icon-intelligence
+pnpm add icon-intelligence
 ```
 
 ### bun
 ```bash
-bun add @uthuman/icon-intelligence
+bun add icon-intelligence
 ```
 
 ### deno
 ```typescript
-import { search, getAll } from "npm:@uthuman/icon-intelligence";
+import { search, getAll } from "npm:icon-intelligence";
 ```
 
 ### cnpm
 ```bash
-cnpm install @uthuman/icon-intelligence
+cnpm install icon-intelligence
 ```
 
 ### rush
 ```bash
-rush add -p @uthuman/icon-intelligence
+rush add -p icon-intelligence
 ```
 
 ### lerna
 ```bash
-lerna add @uthuman/icon-intelligence
+lerna add icon-intelligence
 ```
 
 ### volta
 ```bash
-volta install @uthuman/icon-intelligence
+volta install icon-intelligence
 ```
 
 ## Quick Usage (No Install)
 
 ### npx
 ```bash
-npx @uthuman/icon-intelligence search dashboard
-npx @uthuman/icon-intelligence stats
-npx @uthuman/icon-intelligence random 10
+npx icon-intelligence search dashboard
+npx icon-intelligence stats
+npx icon-intelligence random 10
 ```
 
 ## Global Install
 
 ```bash
-npm install -g @uthuman/icon-intelligence
+npm install -g icon-intelligence
 icon-intelligence search heart
 icon-intelligence stats
 ```
@@ -68,7 +68,7 @@ icon-intelligence stats
 
 ```dockerfile
 FROM node:22-alpine
-RUN npm install -g @uthuman/icon-intelligence
+RUN npm install -g icon-intelligence
 ENTRYPOINT ["icon-intelligence"]
 ```
 
@@ -77,11 +77,11 @@ ENTRYPOINT ["icon-intelligence"]
 ### GitHub Actions
 ```yaml
 - name: Install Icon Intelligence
-  run: npm install @uthuman/icon-intelligence
+  run: npm install icon-intelligence
 ```
 
 ### GitLab CI
 ```yaml
 script:
-  - npm install @uthuman/icon-intelligence
+  - npm install icon-intelligence
 ```

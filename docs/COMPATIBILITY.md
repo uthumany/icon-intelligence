@@ -408,10 +408,10 @@ npx icon-intelligence search "heart"
 
 ### Getting Help
 
-- 📖 [Documentation](https://github.com/uthuman/icon-intelligence#readme)
-- 🐛 [Report Issues](https://github.com/uthuman/icon-intelligence/issues)
-- 💬 [Discussions](https://github.com/uthuman/icon-intelligence/discussions)
-- 📧 [Email Support](mailto:uthuman@github.com)
+- 📖 [Documentation](https://github.com/uthumany/icon-intelligence#readme)
+- 🐛 [Report Issues](https://github.com/uthumany/icon-intelligence/issues)
+- 💬 [Discussions](https://github.com/uthumany/icon-intelligence/discussions)
+- 📧 [Email Support](mailto:uthumany@github.com)
 
 ---
 

@@ -52,13 +52,13 @@ Please read and follow our [Code of Conduct](CODE_OF_CONDUCT.md). We are committ
 
 ### Before Reporting
 
-- Search [existing issues](https://github.com/uthuman/icon-intelligence/issues) to avoid duplicates
+- Search [existing issues](https://github.com/uthumany/icon-intelligence/issues) to avoid duplicates
 - Test with the latest version of Icon Intelligence
 - Reproduce the bug in a minimal environment
 
 ### Bug Report Template
 
-Use the [Bug Report Template](https://github.com/uthuman/icon-intelligence/issues/new?template=bug_report.md) when filing a bug. Include:
+Use the [Bug Report Template](https://github.com/uthumany/icon-intelligence/issues/new?template=bug_report.md) when filing a bug. Include:
 
 1. **Description** — Clear description of the bug
 2. **Steps to Reproduce** — Numbered steps to reproduce the behavior
@@ -91,7 +91,7 @@ Use the [Bug Report Template](https://github.com/uthuman/icon-intelligence/issue
 
 ### Feature Request Template
 
-Use the [Feature Request Template](https://github.com/uthuman/icon-intelligence/issues/new?template=feature_request.md). Include:
+Use the [Feature Request Template](https://github.com/uthumany/icon-intelligence/issues/new?template=feature_request.md). Include:
 
 1. **Problem Statement** — What problem does this feature solve?
 2. **Proposed Solution** — How should the feature work?
@@ -101,7 +101,7 @@ Use the [Feature Request Template](https://github.com/uthuman/icon-intelligence/
 
 ### Feature Categories
 
-- **New Icons** — Request new icon additions (use [Icon Request Template](https://github.com/uthuman/icon-intelligence/issues/new?template=icon_request.md))
+- **New Icons** — Request new icon additions (use [Icon Request Template](https://github.com/uthumany/icon-intelligence/issues/new?template=icon_request.md))
 - **New Styles** — Request new style variants (e.g., animated, 3D)
 - **Framework Support** — Request integration with new frameworks
 - **AI Agent Support** — Request integration with new AI agents
@@ -122,7 +122,7 @@ Use the [Feature Request Template](https://github.com/uthuman/icon-intelligence/
    - `docs/description` — Documentation changes
    - `icons/description` — New icon additions
    - `refactor/description` — Code refactoring
-3. **Write clear PR description** using the [PR Template](https://github.com/uthuman/icon-intelligence/blob/main/.github/PULL_REQUEST_TEMPLATE.md)
+3. **Write clear PR description** using the [PR Template](https://github.com/uthumany/icon-intelligence/blob/main/.github/PULL_REQUEST_TEMPLATE.md)
 4. **Include tests** for new functionality
 5. **Update documentation** if your change affects the public API
 6. **Ensure CI passes** — All checks must be green
@@ -402,7 +402,7 @@ describe('searchIcons', () => {
 
 ```bash
 # Clone the repo
-git clone https://github.com/uthuman/icon-intelligence.git
+git clone https://github.com/uthumany/icon-intelligence.git
 cd icon-intelligence
 
 # Install dependencies
@@ -439,9 +439,9 @@ npm run dev
 
 ## Questions?
 
-- 💬 [GitHub Discussions](https://github.com/uthuman/icon-intelligence/discussions) — Ask questions and share ideas
-- 🐛 [Issues](https://github.com/uthuman/icon-intelligence/issues) — Report bugs and request features
-- 📧 Email: [uthuman@github.com](mailto:uthuman@github.com)
+- 💬 [GitHub Discussions](https://github.com/uthumany/icon-intelligence/discussions) — Ask questions and share ideas
+- 🐛 [Issues](https://github.com/uthumany/icon-intelligence/issues) — Report bugs and request features
+- 📧 Email: [uthuman@github.com](mailto:uthumany@github.com)
 
 ---
 

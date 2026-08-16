@@ -125,6 +125,41 @@ The first stable release of Icon Intelligence — a comprehensive icon library w
 
 ---
 
+## [1.1.0] — 2026-08-16
+
+### 🐛 Fixed
+- `stats` CLI crash — now consumes the stats shape actually produced by `stats.calculate()`
+- `export` CLI crash — corrects function imports from `lib/exporter`
+- `getSvgPath()` returned paths to files that did not exist — now uses the verified schema-v2 `local_path` (returns `null` for remote-only icons)
+- Search `relevance` could exceed 100 — now capped at 100
+- Negative CLI counts (`random -1`) now exit with code 1 (minimist treated them as flags)
+- `--version`/`-v` fell through to the help screen — now handled as boolean flags
+- ANSI color codes leaked into pipes and CI logs — now emitted only on TTYs
+- Empty `license`/`tags`/`filename` columns in exports — all schema fields now populated
+
+### 📊 Data
+- New normalization pipeline (`npm run normalize` / `npm run build`):
+  - 874 identical-content SVG duplicates removed (5,237 → 4,363)
+  - 284 name-file mismatches flagged; 12 wrong scraped names self-corrected from their files
+  - Canonical style vocabulary (12 styles) replacing free-text values
+  - 9,800+ tags generated across the database (was 0)
+  - Unified **schema v2**: `id`, `name`, `category`, `style`, `type`, `source`, `pack`, `tags`, `license`, `license_url`, `local_path`, `content_hash`, `quality_flags`
+  - Pipeline is idempotent and verified on every run (`npm run build` in CI fails on drift)
+- Added `THIRD_PARTY_NOTICES.md` documenting per-source icon licensing (SVGRepo per-icon CC, IconArchive personal-use, Icon-Icons per-icon terms)
+
+### ✨ Added
+- `filterByTag(tag)` and `listSources()` API methods; `tag` and `offset` search options
+- Input validation on `search()` and `getRandom()` (`TypeError` / `RangeError`)
+- Unbiased Fisher-Yates shuffle in `getRandom()`
+- `loader.clearCache()` for testability
+- 31 new tests (45 total, up from 14): schema contracts, validation, exporter formats, CLI subprocess coverage
+
+### 📝 Docs
+- README corrected: real sources (SVGRepo, IconArchive, Icon-Icons), correct install name, schema v2 note
+- `@uthuman/icon-intelligence` references replaced with `icon-intelligence`; `uthuman` → `uthumany` across docs
+
+---
+
 ## [Unreleased]
 
 ### Planned
@@ -163,7 +198,7 @@ No deprecations in v1.0.0.
 
 ## Links
 
-- [GitHub Releases](https://github.com/uthuman/icon-intelligence/releases)
+- [GitHub Releases](https://github.com/uthumany/icon-intelligence/releases)
 - [npm Package](https://www.npmjs.com/package/icon-intelligence)
-- [Documentation](https://github.com/uthuman/icon-intelligence#readme)
+- [Documentation](https://github.com/uthumany/icon-intelligence#readme)
 - [Contributing](CONTRIBUTING.md)

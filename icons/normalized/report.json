@@ -1,0 +1,4418 @@
+{
+  "generated_at": "2026-08-16T01:28:49.957Z",
+  "pipeline_version": "1.0.0",
+  "input": {
+    "svg_raw": 5237,
+    "png_raw": 5451,
+    "svg_missing_files": 1
+  },
+  "dedupe": {
+    "svg_groups": 0,
+    "svg_records_removed": 874,
+    "png_records_removed": 0
+  },
+  "output": {
+    "dir": "/home/ubuntu/icon-intelligence/icons/normalized",
+    "total": 9810,
+    "by_type": {
+      "svg": 4359,
+      "png": 5451
+    },
+    "by_style": {
+      "multicolor": 8019,
+      "sticker": 46,
+      "flat": 580,
+      "duotone": 558,
+      "rounded": 41,
+      "filled": 187,
+      "gradient": 25,
+      "outline": 52,
+      "emoji": 282,
+      "3d": 20
+    },
+    "by_source": {
+      "svgrepo": 4359,
+      "iconarchive": 1992,
+      "icon-icons": 3459
+    },
+    "unique_names": 7937,
+    "records_with_flags": 1316,
+    "names_corrected": 9,
+    "cross_collection_artwork_reuse": 558
+  },
+  "changes": {
+    "svg_removals": [
+      {
+        "removed": "Ai",
+        "reason": "identical_content",
+        "kept_instead": "Ai"
+      },
+      {
+        "removed": "Ai",
+        "reason": "identical_content",
+        "kept_instead": "Ai"
+      },
+      {
+        "removed": "Ai",
+        "reason": "identical_content",
+        "kept_instead": "Ai"
+      },
+      {
+        "removed": "Ai",
+        "reason": "identical_content",
+        "kept_instead": "Ai"
+      },
+      {
+        "removed": "Ai",
+        "reason": "identical_content",
+        "kept_instead": "Ai"
+      },
+      {
+        "removed": "Ai",
+        "reason": "identical_content",
+        "kept_instead": "Ai"
+      },
+      {
+        "removed": "Ai Ai",
+        "reason": "identical_content",
+        "kept_instead": "Ai Ai"
+      },
+      {
+        "removed": "Ai Ai",
+        "reason": "identical_content",
+        "kept_instead": "Ai Ai"
+      },
+      {
+        "removed": "Ai Ai",
+        "reason": "identical_content",
+        "kept_instead": "Ai Ai"
+      },
+      {
+        "removed": "Ai Ai",
+        "reason": "identical_content",
+        "kept_instead": "Ai Ai"
+      },
+      {
+        "removed": "Ai Ai",
+        "reason": "identical_content",
+        "kept_instead": "Ai Ai"
+      },
+      {
+        "removed": "Ai Ai",
+        "reason": "identical_content",
+        "kept_instead": "Ai Ai"
+      },
+      {
+        "removed": "Ai Ai",
+        "reason": "identical_content",
+        "kept_instead": "Ai Ai"
+      },
+      {
+        "removed": "Ai Ai",
+        "reason": "identical_content",
+        "kept_instead": "Ai Ai"
+      },
+      {
+        "removed": "Ai Ai",
+        "reason": "identical_content",
+        "kept_instead": "Ai Ai"
+      },
+      {
+        "removed": "Ai Ai",
+        "reason": "identical_content",
+        "kept_instead": "Ai Ai"
+      },
+      {
+        "removed": "Ai Ai",
+        "reason": "identical_content",
+        "kept_instead": "Ai Ai"
+      },
+      {
+        "removed": "Ai File",
+        "reason": "identical_content",
+        "kept_instead": "Ai File"
+      },
+      {
+        "removed": "Ai File",
+        "reason": "identical_content",
+        "kept_instead": "Ai File"
+      },
+      {
+        "removed": "Ai File",
+        "reason": "identical_content",
+        "kept_instead": "Ai File"
+      },
+      {
+        "removed": "Ai File Format",
+        "reason": "identical_content",
+        "kept_instead": "Ai File Format"
+      },
+      {
+        "removed": "analytics",
+        "reason": "identical_content",
+        "kept_instead": "analytics"
+      },
+      {
+        "removed": "analytics",
+        "reason": "identical_content",
+        "kept_instead": "analytics"
+      },
+      {
+        "removed": "analytics",
+        "reason": "identical_content",
+        "kept_instead": "analytics"
+      },
+      {
+        "removed": "analytics",
+        "reason": "identical_content",
+        "kept_instead": "analytics"
+      },
+      {
+        "removed": "analytics",
+        "reason": "identical_content",
+        "kept_instead": "analytics"
+      },
+      {
+        "removed": "analytics",
+        "reason": "identical_content",
+        "kept_instead": "analytics"
+      },
+      {
+        "removed": "analytics",
+        "reason": "identical_content",
+        "kept_instead": "analytics"
+      },
+      {
+        "removed": "analytics",
+        "reason": "identical_content",
+        "kept_instead": "analytics"
+      },
+      {
+        "removed": "analytics",
+        "reason": "identical_content",
+        "kept_instead": "analytics"
+      },
+      {
+        "removed": "analytics",
+        "reason": "identical_content",
+        "kept_instead": "analytics"
+      },
+      {
+        "removed": "analytics",
+        "reason": "identical_content",
+        "kept_instead": "analytics"
+      },
+      {
+        "removed": "analytics",
+        "reason": "identical_content",
+        "kept_instead": "analytics"
+      },
+      {
+        "removed": "analytics",
+        "reason": "identical_content",
+        "kept_instead": "analytics"
+      },
+      {
+        "removed": "analytics",
+        "reason": "identical_content",
+        "kept_instead": "analytics"
+      },
+      {
+        "removed": "analytics-business-chart",
+        "reason": "identical_content",
+        "kept_instead": "analytics-business-chart"
+      },
+      {
+        "removed": "analytics-dashboard-data",
+        "reason": "identical_content",
+        "kept_instead": "analytics-dashboard-data"
+      },
+      {
+        "removed": "dog-breed",
+        "reason": "identical_content",
+        "kept_instead": "dog-breed"
+      },
+      {
+        "removed": "dog-breed",
+        "reason": "identical_content",
+        "kept_instead": "dog-breed"
+      },
+      {
+        "removed": "dog-breed",
+        "reason": "identical_content",
+        "kept_instead": "dog-breed"
+      },
+      {
+        "removed": "dog-breed",
+        "reason": "identical_content",
+        "kept_instead": "dog-breed"
+      },
+      {
+        "removed": "dog-breed",
+        "reason": "identical_content",
+        "kept_instead": "dog-breed"
+      },
+      {
+        "removed": "dog-breed",
+        "reason": "identical_content",
+        "kept_instead": "dog-breed"
+      },
+      {
+        "removed": "dog-breed",
+        "reason": "identical_content",
+        "kept_instead": "dog-breed"
+      },
+      {
+        "removed": "arrow-up-short-wide",
+        "reason": "identical_content",
+        "kept_instead": "arrow-up-short-wide"
+      },
+      {
+        "removed": "arrow-up-wide-short",
+        "reason": "identical_content",
+        "kept_instead": "arrow-up-wide-short"
+      },
+      {
+        "removed": "briefcase",
+        "reason": "identical_content",
+        "kept_instead": "briefcase"
+      },
+      {
+        "removed": "calendar",
+        "reason": "identical_content",
+        "kept_instead": "calendar"
+      },
+      {
+        "removed": "calendar",
+        "reason": "identical_content",
+        "kept_instead": "calendar"
+      },
+      {
+        "removed": "calendar",
+        "reason": "identical_content",
+        "kept_instead": "calendar"
+      },
+      {
+        "removed": "calendar",
+        "reason": "identical_content",
+        "kept_instead": "calendar"
+      },
+      {
+        "removed": "calendar",
+        "reason": "identical_content",
+        "kept_instead": "calendar"
+      },
+      {
+        "removed": "calendar-add",
+        "reason": "identical_content",
+        "kept_instead": "calendar-add"
+      },
+      {
+        "removed": "calendar-add",
+        "reason": "identical_content",
+        "kept_instead": "calendar-add"
+      },
+      {
+        "removed": "calendar-date",
+        "reason": "identical_content",
+        "kept_instead": "calendar-date"
+      },
+      {
+        "removed": "calendar-date",
+        "reason": "identical_content",
+        "kept_instead": "calendar-date"
+      },
+      {
+        "removed": "calendar-mark",
+        "reason": "identical_content",
+        "kept_instead": "calendar-mark"
+      },
+      {
+        "removed": "calendar-mark",
+        "reason": "identical_content",
+        "kept_instead": "calendar-mark"
+      },
+      {
+        "removed": "calendar-mark",
+        "reason": "identical_content",
+        "kept_instead": "calendar-mark"
+      },
+      {
+        "removed": "calendar-minimalistic",
+        "reason": "identical_content",
+        "kept_instead": "calendar-minimalistic"
+      },
+      {
+        "removed": "calendar-minimalistic",
+        "reason": "identical_content",
+        "kept_instead": "calendar-minimalistic"
+      },
+      {
+        "removed": "calendar-minimalistic",
+        "reason": "identical_content",
+        "kept_instead": "calendar-minimalistic"
+      },
+      {
+        "removed": "calendar-search",
+        "reason": "identical_content",
+        "kept_instead": "calendar-search"
+      },
+      {
+        "removed": "calendar-search",
+        "reason": "identical_content",
+        "kept_instead": "calendar-search"
+      },
+      {
+        "removed": "calendar-search",
+        "reason": "identical_content",
+        "kept_instead": "calendar-search"
+      },
+      {
+        "removed": "chart",
+        "reason": "identical_content",
+        "kept_instead": "chart"
+      },
+      {
+        "removed": "chart",
+        "reason": "identical_content",
+        "kept_instead": "chart"
+      },
+      {
+        "removed": "chart",
+        "reason": "identical_content",
+        "kept_instead": "chart"
+      },
+      {
+        "removed": "chart",
+        "reason": "identical_content",
+        "kept_instead": "chart"
+      },
+      {
+        "removed": "chart",
+        "reason": "identical_content",
+        "kept_instead": "chart"
+      },
+      {
+        "removed": "chart-2",
+        "reason": "identical_content",
+        "kept_instead": "chart-2"
+      },
+      {
+        "removed": "chart-2",
+        "reason": "identical_content",
+        "kept_instead": "chart-2"
+      },
+      {
+        "removed": "chart-2",
+        "reason": "identical_content",
+        "kept_instead": "chart-2"
+      },
+      {
+        "removed": "chart-2",
+        "reason": "identical_content",
+        "kept_instead": "chart-2"
+      },
+      {
+        "removed": "chart-2",
+        "reason": "identical_content",
+        "kept_instead": "chart-2"
+      },
+      {
+        "removed": "chart-bar",
+        "reason": "identical_content",
+        "kept_instead": "chart-bar"
+      },
+      {
+        "removed": "chart-bar",
+        "reason": "identical_content",
+        "kept_instead": "chart-bar"
+      },
+      {
+        "removed": "chart-column",
+        "reason": "identical_content",
+        "kept_instead": "chart-column"
+      },
+      {
+        "removed": "chart-line",
+        "reason": "identical_content",
+        "kept_instead": "chart-line"
+      },
+      {
+        "removed": "chart-line",
+        "reason": "identical_content",
+        "kept_instead": "chart-line"
+      },
+      {
+        "removed": "chart-pie",
+        "reason": "identical_content",
+        "kept_instead": "chart-pie"
+      },
+      {
+        "removed": "chart-pie",
+        "reason": "identical_content",
+        "kept_instead": "chart-pie"
+      },
+      {
+        "removed": "chart-square",
+        "reason": "identical_content",
+        "kept_instead": "chart-square"
+      },
+      {
+        "removed": "chart-square",
+        "reason": "identical_content",
+        "kept_instead": "chart-square"
+      },
+      {
+        "removed": "chart-square",
+        "reason": "identical_content",
+        "kept_instead": "chart-square"
+      },
+      {
+        "removed": "chart-square",
+        "reason": "identical_content",
+        "kept_instead": "chart-square"
+      },
+      {
+        "removed": "chart-square",
+        "reason": "identical_content",
+        "kept_instead": "chart-square"
+      },
+      {
+        "removed": "chat-dots",
+        "reason": "identical_content",
+        "kept_instead": "chat-dots"
+      },
+      {
+        "removed": "chat-dots",
+        "reason": "identical_content",
+        "kept_instead": "chat-dots"
+      },
+      {
+        "removed": "chat-line",
+        "reason": "identical_content",
+        "kept_instead": "chat-line"
+      },
+      {
+        "removed": "chat-round",
+        "reason": "identical_content",
+        "kept_instead": "chat-round"
+      },
+      {
+        "removed": "chat-round",
+        "reason": "identical_content",
+        "kept_instead": "chat-round"
+      },
+      {
+        "removed": "chat-round-call",
+        "reason": "identical_content",
+        "kept_instead": "chat-round-call"
+      },
+      {
+        "removed": "chat-round-check",
+        "reason": "identical_content",
+        "kept_instead": "chat-round-check"
+      },
+      {
+        "removed": "chat-round-check",
+        "reason": "identical_content",
+        "kept_instead": "chat-round-check"
+      },
+      {
+        "removed": "chat-round-dots",
+        "reason": "identical_content",
+        "kept_instead": "chat-round-dots"
+      },
+      {
+        "removed": "chat-round-dots",
+        "reason": "identical_content",
+        "kept_instead": "chat-round-dots"
+      },
+      {
+        "removed": "chat-round-like",
+        "reason": "identical_content",
+        "kept_instead": "chat-round-like"
+      },
+      {
+        "removed": "chat-round-like",
+        "reason": "identical_content",
+        "kept_instead": "chat-round-like"
+      },
+      {
+        "removed": "chat-round-line",
+        "reason": "identical_content",
+        "kept_instead": "chat-round-line"
+      },
+      {
+        "removed": "chat-round-line",
+        "reason": "identical_content",
+        "kept_instead": "chat-round-line"
+      },
+      {
+        "removed": "chat-round-money",
+        "reason": "identical_content",
+        "kept_instead": "chat-round-money"
+      },
+      {
+        "removed": "chat-round-money",
+        "reason": "identical_content",
+        "kept_instead": "chat-round-money"
+      },
+      {
+        "removed": "chat-round-unread",
+        "reason": "identical_content",
+        "kept_instead": "chat-round-unread"
+      },
+      {
+        "removed": "chat-round-unread",
+        "reason": "identical_content",
+        "kept_instead": "chat-round-unread"
+      },
+      {
+        "removed": "chat-round-video",
+        "reason": "identical_content",
+        "kept_instead": "chat-round-video"
+      },
+      {
+        "removed": "chat-round-video",
+        "reason": "identical_content",
+        "kept_instead": "chat-round-video"
+      },
+      {
+        "removed": "chat-square",
+        "reason": "identical_content",
+        "kept_instead": "chat-square"
+      },
+      {
+        "removed": "chat-square-2",
+        "reason": "identical_content",
+        "kept_instead": "chat-square-2"
+      },
+      {
+        "removed": "chat-square-2",
+        "reason": "identical_content",
+        "kept_instead": "chat-square-2"
+      },
+      {
+        "removed": "chat-square-arrow",
+        "reason": "identical_content",
+        "kept_instead": "chat-square-arrow"
+      },
+      {
+        "removed": "chat-square-call",
+        "reason": "identical_content",
+        "kept_instead": "chat-square-call"
+      },
+      {
+        "removed": "chat-square-check",
+        "reason": "identical_content",
+        "kept_instead": "chat-square-check"
+      },
+      {
+        "removed": "chat-square-code",
+        "reason": "identical_content",
+        "kept_instead": "chat-square-code"
+      },
+      {
+        "removed": "chat-square-like",
+        "reason": "identical_content",
+        "kept_instead": "chat-square-like"
+      },
+      {
+        "removed": "chat-unread",
+        "reason": "identical_content",
+        "kept_instead": "chat-unread"
+      },
+      {
+        "removed": "chat-unread",
+        "reason": "identical_content",
+        "kept_instead": "chat-unread"
+      },
+      {
+        "removed": "cloud",
+        "reason": "identical_content",
+        "kept_instead": "cloud"
+      },
+      {
+        "removed": "cloud",
+        "reason": "identical_content",
+        "kept_instead": "cloud"
+      },
+      {
+        "removed": "cloud-arrow-up",
+        "reason": "identical_content",
+        "kept_instead": "cloud-arrow-up"
+      },
+      {
+        "removed": "cloud-rain",
+        "reason": "identical_content",
+        "kept_instead": "cloud-rain"
+      },
+      {
+        "removed": "Code",
+        "reason": "identical_content",
+        "kept_instead": "Code"
+      },
+      {
+        "removed": "Code",
+        "reason": "identical_content",
+        "kept_instead": "Code"
+      },
+      {
+        "removed": "Code",
+        "reason": "identical_content",
+        "kept_instead": "Code"
+      },
+      {
+        "removed": "Code",
+        "reason": "identical_content",
+        "kept_instead": "Code"
+      },
+      {
+        "removed": "Code",
+        "reason": "identical_content",
+        "kept_instead": "Code"
+      },
+      {
+        "removed": "Code",
+        "reason": "identical_content",
+        "kept_instead": "Code"
+      },
+      {
+        "removed": "Code",
+        "reason": "identical_content",
+        "kept_instead": "Code"
+      },
+      {
+        "removed": "Code",
+        "reason": "identical_content",
+        "kept_instead": "Code"
+      },
+      {
+        "removed": "Code",
+        "reason": "identical_content",
+        "kept_instead": "Code"
+      },
+      {
+        "removed": "Code",
+        "reason": "identical_content",
+        "kept_instead": "Code"
+      },
+      {
+        "removed": "Code 2",
+        "reason": "identical_content",
+        "kept_instead": "Code 2"
+      },
+      {
+        "removed": "Code 2",
+        "reason": "identical_content",
+        "kept_instead": "Code 2"
+      },
+      {
+        "removed": "Code 2",
+        "reason": "identical_content",
+        "kept_instead": "Code 2"
+      },
+      {
+        "removed": "Code 2",
+        "reason": "identical_content",
+        "kept_instead": "Code 2"
+      },
+      {
+        "removed": "Code 2",
+        "reason": "identical_content",
+        "kept_instead": "Code 2"
+      },
+      {
+        "removed": "Code Circle",
+        "reason": "identical_content",
+        "kept_instead": "Code Circle"
+      },
+      {
+        "removed": "Code Circle",
+        "reason": "identical_content",
+        "kept_instead": "Code Circle"
+      },
+      {
+        "removed": "Code Circle",
+        "reason": "identical_content",
+        "kept_instead": "Code Circle"
+      },
+      {
+        "removed": "Code Circle",
+        "reason": "identical_content",
+        "kept_instead": "Code Circle"
+      },
+      {
+        "removed": "Code Circle",
+        "reason": "identical_content",
+        "kept_instead": "Code Circle"
+      },
+      {
+        "removed": "Code File",
+        "reason": "identical_content",
+        "kept_instead": "Code File"
+      },
+      {
+        "removed": "Code File",
+        "reason": "identical_content",
+        "kept_instead": "Code File"
+      },
+      {
+        "removed": "Code File",
+        "reason": "identical_content",
+        "kept_instead": "Code File"
+      },
+      {
+        "removed": "Code File",
+        "reason": "identical_content",
+        "kept_instead": "Code File"
+      },
+      {
+        "removed": "Code File",
+        "reason": "identical_content",
+        "kept_instead": "Code File"
+      },
+      {
+        "removed": "Code Scan",
+        "reason": "identical_content",
+        "kept_instead": "Code Scan"
+      },
+      {
+        "removed": "Code Scan",
+        "reason": "identical_content",
+        "kept_instead": "Code Scan"
+      },
+      {
+        "removed": "Code Scan",
+        "reason": "identical_content",
+        "kept_instead": "Code Scan"
+      },
+      {
+        "removed": "Code Scan",
+        "reason": "identical_content",
+        "kept_instead": "Code Scan"
+      },
+      {
+        "removed": "Code Scan",
+        "reason": "identical_content",
+        "kept_instead": "Code Scan"
+      },
+      {
+        "removed": "Code Square",
+        "reason": "identical_content",
+        "kept_instead": "Code Square"
+      },
+      {
+        "removed": "Code Square",
+        "reason": "identical_content",
+        "kept_instead": "Code Square"
+      },
+      {
+        "removed": "Code Square",
+        "reason": "identical_content",
+        "kept_instead": "Code Square"
+      },
+      {
+        "removed": "Code Square",
+        "reason": "identical_content",
+        "kept_instead": "Code Square"
+      },
+      {
+        "removed": "Code Square",
+        "reason": "identical_content",
+        "kept_instead": "Code Square"
+      },
+      {
+        "removed": "chat",
+        "reason": "identical_content",
+        "kept_instead": "chat"
+      },
+      {
+        "removed": "chat-message-text-sms-comment",
+        "reason": "identical_content",
+        "kept_instead": "chat-message-text-sms-comment"
+      },
+      {
+        "removed": "chat-message-text-sms-comment-1",
+        "reason": "identical_content",
+        "kept_instead": "chat-message-text-sms-comment-1"
+      },
+      {
+        "removed": "dashboard",
+        "reason": "identical_content",
+        "kept_instead": "dashboard"
+      },
+      {
+        "removed": "dashboard",
+        "reason": "identical_content",
+        "kept_instead": "dashboard"
+      },
+      {
+        "removed": "dashboard",
+        "reason": "identical_content",
+        "kept_instead": "dashboard"
+      },
+      {
+        "removed": "dashboard",
+        "reason": "identical_content",
+        "kept_instead": "dashboard"
+      },
+      {
+        "removed": "dashboard",
+        "reason": "identical_content",
+        "kept_instead": "dashboard"
+      },
+      {
+        "removed": "dashboard",
+        "reason": "identical_content",
+        "kept_instead": "dashboard"
+      },
+      {
+        "removed": "dashboard",
+        "reason": "identical_content",
+        "kept_instead": "dashboard"
+      },
+      {
+        "removed": "dashboard",
+        "reason": "identical_content",
+        "kept_instead": "dashboard"
+      },
+      {
+        "removed": "dashboard",
+        "reason": "identical_content",
+        "kept_instead": "dashboard"
+      },
+      {
+        "removed": "dashboard",
+        "reason": "identical_content",
+        "kept_instead": "dashboard"
+      },
+      {
+        "removed": "dashboard",
+        "reason": "identical_content",
+        "kept_instead": "dashboard"
+      },
+      {
+        "removed": "dashboard",
+        "reason": "identical_content",
+        "kept_instead": "dashboard"
+      },
+      {
+        "removed": "dashboard",
+        "reason": "identical_content",
+        "kept_instead": "dashboard"
+      },
+      {
+        "removed": "dashboard",
+        "reason": "identical_content",
+        "kept_instead": "dashboard"
+      },
+      {
+        "removed": "dashboard",
+        "reason": "identical_content",
+        "kept_instead": "dashboard"
+      },
+      {
+        "removed": "dashboard",
+        "reason": "identical_content",
+        "kept_instead": "dashboard"
+      },
+      {
+        "removed": "dashboard",
+        "reason": "identical_content",
+        "kept_instead": "dashboard"
+      },
+      {
+        "removed": "dashboard",
+        "reason": "identical_content",
+        "kept_instead": "dashboard"
+      },
+      {
+        "removed": "dashboard",
+        "reason": "identical_content",
+        "kept_instead": "dashboard"
+      },
+      {
+        "removed": "dashboard",
+        "reason": "identical_content",
+        "kept_instead": "dashboard"
+      },
+      {
+        "removed": "dashboard",
+        "reason": "identical_content",
+        "kept_instead": "dashboard"
+      },
+      {
+        "removed": "dashboard",
+        "reason": "identical_content",
+        "kept_instead": "dashboard"
+      },
+      {
+        "removed": "dashboard",
+        "reason": "identical_content",
+        "kept_instead": "dashboard"
+      },
+      {
+        "removed": "dashboard",
+        "reason": "identical_content",
+        "kept_instead": "dashboard"
+      },
+      {
+        "removed": "dashboard",
+        "reason": "identical_content",
+        "kept_instead": "dashboard"
+      },
+      {
+        "removed": "dashboard",
+        "reason": "identical_content",
+        "kept_instead": "dashboard"
+      },
+      {
+        "removed": "dashboard-2",
+        "reason": "identical_content",
+        "kept_instead": "dashboard-2"
+      },
+      {
+        "removed": "dashboard-3",
+        "reason": "identical_content",
+        "kept_instead": "dashboard-3"
+      },
+      {
+        "removed": "dashboard-alt",
+        "reason": "identical_content",
+        "kept_instead": "dashboard-alt"
+      },
+      {
+        "removed": "dashboard-alt",
+        "reason": "identical_content",
+        "kept_instead": "dashboard-alt"
+      },
+      {
+        "removed": "dashboard-alt",
+        "reason": "identical_content",
+        "kept_instead": "dashboard-alt"
+      },
+      {
+        "removed": "dashboard-alt",
+        "reason": "identical_content",
+        "kept_instead": "dashboard-alt"
+      },
+      {
+        "removed": "dashboard-alt-2",
+        "reason": "identical_content",
+        "kept_instead": "dashboard-alt-2"
+      },
+      {
+        "removed": "dashboard-alt-2",
+        "reason": "identical_content",
+        "kept_instead": "dashboard-alt-2"
+      },
+      {
+        "removed": "dashboard-alt-2",
+        "reason": "identical_content",
+        "kept_instead": "dashboard-alt-2"
+      },
+      {
+        "removed": "dashboard-alt-2",
+        "reason": "identical_content",
+        "kept_instead": "dashboard-alt-2"
+      },
+      {
+        "removed": "dashboard-alt-3",
+        "reason": "identical_content",
+        "kept_instead": "dashboard-alt-3"
+      },
+      {
+        "removed": "dashboard-alt-3",
+        "reason": "identical_content",
+        "kept_instead": "dashboard-alt-3"
+      },
+      {
+        "removed": "database",
+        "reason": "identical_content",
+        "kept_instead": "database"
+      },
+      {
+        "removed": "database",
+        "reason": "identical_content",
+        "kept_instead": "database"
+      },
+      {
+        "removed": "database",
+        "reason": "identical_content",
+        "kept_instead": "database"
+      },
+      {
+        "removed": "database",
+        "reason": "identical_content",
+        "kept_instead": "database"
+      },
+      {
+        "removed": "database",
+        "reason": "identical_content",
+        "kept_instead": "database"
+      },
+      {
+        "removed": "database",
+        "reason": "identical_content",
+        "kept_instead": "database"
+      },
+      {
+        "removed": "database",
+        "reason": "identical_content",
+        "kept_instead": "database"
+      },
+      {
+        "removed": "database",
+        "reason": "identical_content",
+        "kept_instead": "database"
+      },
+      {
+        "removed": "database",
+        "reason": "identical_content",
+        "kept_instead": "database"
+      },
+      {
+        "removed": "database",
+        "reason": "identical_content",
+        "kept_instead": "database"
+      },
+      {
+        "removed": "database",
+        "reason": "identical_content",
+        "kept_instead": "database"
+      },
+      {
+        "removed": "database",
+        "reason": "identical_content",
+        "kept_instead": "database"
+      },
+      {
+        "removed": "database",
+        "reason": "identical_content",
+        "kept_instead": "database"
+      },
+      {
+        "removed": "database",
+        "reason": "identical_content",
+        "kept_instead": "database"
+      },
+      {
+        "removed": "database",
+        "reason": "identical_content",
+        "kept_instead": "database"
+      },
+      {
+        "removed": "database",
+        "reason": "identical_content",
+        "kept_instead": "database"
+      },
+      {
+        "removed": "database",
+        "reason": "identical_content",
+        "kept_instead": "database"
+      },
+      {
+        "removed": "database",
+        "reason": "identical_content",
+        "kept_instead": "database"
+      },
+      {
+        "removed": "database",
+        "reason": "identical_content",
+        "kept_instead": "database"
+      },
+      {
+        "removed": "database",
+        "reason": "identical_content",
+        "kept_instead": "database"
+      },
+      {
+        "removed": "database",
+        "reason": "identical_content",
+        "kept_instead": "database"
+      },
+      {
+        "removed": "database",
+        "reason": "identical_content",
+        "kept_instead": "database"
+      },
+      {
+        "removed": "database",
+        "reason": "identical_content",
+        "kept_instead": "database"
+      },
+      {
+        "removed": "database",
+        "reason": "identical_content",
+        "kept_instead": "database"
+      },
+      {
+        "removed": "database",
+        "reason": "identical_content",
+        "kept_instead": "database"
+      },
+      {
+        "removed": "database",
+        "reason": "identical_content",
+        "kept_instead": "database"
+      },
+      {
+        "removed": "database",
+        "reason": "identical_content",
+        "kept_instead": "database"
+      },
+      {
+        "removed": "download",
+        "reason": "identical_content",
+        "kept_instead": "download"
+      },
+      {
+        "removed": "download",
+        "reason": "identical_content",
+        "kept_instead": "download"
+      },
+      {
+        "removed": "download",
+        "reason": "identical_content",
+        "kept_instead": "download"
+      },
+      {
+        "removed": "download",
+        "reason": "identical_content",
+        "kept_instead": "download"
+      },
+      {
+        "removed": "download",
+        "reason": "identical_content",
+        "kept_instead": "download"
+      },
+      {
+        "removed": "download",
+        "reason": "identical_content",
+        "kept_instead": "download"
+      },
+      {
+        "removed": "download",
+        "reason": "identical_content",
+        "kept_instead": "download"
+      },
+      {
+        "removed": "download",
+        "reason": "identical_content",
+        "kept_instead": "download"
+      },
+      {
+        "removed": "download",
+        "reason": "identical_content",
+        "kept_instead": "download"
+      },
+      {
+        "removed": "download",
+        "reason": "identical_content",
+        "kept_instead": "download"
+      },
+      {
+        "removed": "download",
+        "reason": "identical_content",
+        "kept_instead": "download"
+      },
+      {
+        "removed": "download",
+        "reason": "identical_content",
+        "kept_instead": "download"
+      },
+      {
+        "removed": "download",
+        "reason": "identical_content",
+        "kept_instead": "download"
+      },
+      {
+        "removed": "download",
+        "reason": "identical_content",
+        "kept_instead": "download"
+      },
+      {
+        "removed": "download",
+        "reason": "identical_content",
+        "kept_instead": "download"
+      },
+      {
+        "removed": "download",
+        "reason": "identical_content",
+        "kept_instead": "download"
+      },
+      {
+        "removed": "download",
+        "reason": "identical_content",
+        "kept_instead": "download"
+      },
+      {
+        "removed": "download",
+        "reason": "identical_content",
+        "kept_instead": "download"
+      },
+      {
+        "removed": "download",
+        "reason": "identical_content",
+        "kept_instead": "download"
+      },
+      {
+        "removed": "download-cloud",
+        "reason": "identical_content",
+        "kept_instead": "download-cloud"
+      },
+      {
+        "removed": "download-minimalistic",
+        "reason": "identical_content",
+        "kept_instead": "download-minimalistic"
+      },
+      {
+        "removed": "download-minimalistic",
+        "reason": "identical_content",
+        "kept_instead": "download-minimalistic"
+      },
+      {
+        "removed": "download-minimalistic",
+        "reason": "identical_content",
+        "kept_instead": "download-minimalistic"
+      },
+      {
+        "removed": "download-minimalistic",
+        "reason": "identical_content",
+        "kept_instead": "download-minimalistic"
+      },
+      {
+        "removed": "download-minimalistic",
+        "reason": "identical_content",
+        "kept_instead": "download-minimalistic"
+      },
+      {
+        "removed": "download-square",
+        "reason": "identical_content",
+        "kept_instead": "download-square"
+      },
+      {
+        "removed": "download-square",
+        "reason": "identical_content",
+        "kept_instead": "download-square"
+      },
+      {
+        "removed": "download-square",
+        "reason": "identical_content",
+        "kept_instead": "download-square"
+      },
+      {
+        "removed": "download-square",
+        "reason": "identical_content",
+        "kept_instead": "download-square"
+      },
+      {
+        "removed": "download-square",
+        "reason": "identical_content",
+        "kept_instead": "download-square"
+      },
+      {
+        "removed": "download-twice-square",
+        "reason": "identical_content",
+        "kept_instead": "download-twice-square"
+      },
+      {
+        "removed": "download-twice-square",
+        "reason": "identical_content",
+        "kept_instead": "download-twice-square"
+      },
+      {
+        "removed": "download-twice-square",
+        "reason": "identical_content",
+        "kept_instead": "download-twice-square"
+      },
+      {
+        "removed": "download-twice-square",
+        "reason": "identical_content",
+        "kept_instead": "download-twice-square"
+      },
+      {
+        "removed": "download-twice-square",
+        "reason": "identical_content",
+        "kept_instead": "download-twice-square"
+      },
+      {
+        "removed": "office",
+        "reason": "identical_content",
+        "kept_instead": "office"
+      },
+      {
+        "removed": "email",
+        "reason": "identical_content",
+        "kept_instead": "email"
+      },
+      {
+        "removed": "email",
+        "reason": "identical_content",
+        "kept_instead": "email"
+      },
+      {
+        "removed": "email",
+        "reason": "identical_content",
+        "kept_instead": "email"
+      },
+      {
+        "removed": "email",
+        "reason": "identical_content",
+        "kept_instead": "email"
+      },
+      {
+        "removed": "email",
+        "reason": "identical_content",
+        "kept_instead": "email"
+      },
+      {
+        "removed": "email",
+        "reason": "identical_content",
+        "kept_instead": "email"
+      },
+      {
+        "removed": "email",
+        "reason": "identical_content",
+        "kept_instead": "email"
+      },
+      {
+        "removed": "email",
+        "reason": "identical_content",
+        "kept_instead": "email"
+      },
+      {
+        "removed": "email",
+        "reason": "identical_content",
+        "kept_instead": "email"
+      },
+      {
+        "removed": "email",
+        "reason": "identical_content",
+        "kept_instead": "email"
+      },
+      {
+        "removed": "email",
+        "reason": "identical_content",
+        "kept_instead": "email"
+      },
+      {
+        "removed": "email",
+        "reason": "identical_content",
+        "kept_instead": "email"
+      },
+      {
+        "removed": "email",
+        "reason": "identical_content",
+        "kept_instead": "email"
+      },
+      {
+        "removed": "email",
+        "reason": "identical_content",
+        "kept_instead": "email"
+      },
+      {
+        "removed": "email",
+        "reason": "identical_content",
+        "kept_instead": "email"
+      },
+      {
+        "removed": "email",
+        "reason": "identical_content",
+        "kept_instead": "email"
+      },
+      {
+        "removed": "email-14",
+        "reason": "identical_content",
+        "kept_instead": "email-14"
+      },
+      {
+        "removed": "email-18",
+        "reason": "identical_content",
+        "kept_instead": "email-18"
+      },
+      {
+        "removed": "email-download",
+        "reason": "identical_content",
+        "kept_instead": "email-download"
+      },
+      {
+        "removed": "email-file-text",
+        "reason": "identical_content",
+        "kept_instead": "email-file-text"
+      },
+      {
+        "removed": "email-open",
+        "reason": "identical_content",
+        "kept_instead": "email-open"
+      },
+      {
+        "removed": "email-open",
+        "reason": "identical_content",
+        "kept_instead": "email-open"
+      },
+      {
+        "removed": "email-open",
+        "reason": "identical_content",
+        "kept_instead": "email-open"
+      },
+      {
+        "removed": "email-opened",
+        "reason": "identical_content",
+        "kept_instead": "email-opened"
+      },
+      {
+        "removed": "email-opened",
+        "reason": "identical_content",
+        "kept_instead": "email-opened"
+      },
+      {
+        "removed": "email-part-2",
+        "reason": "identical_content",
+        "kept_instead": "email-part-2"
+      },
+      {
+        "removed": "file-plus",
+        "reason": "identical_content",
+        "kept_instead": "file-plus"
+      },
+      {
+        "removed": "folder",
+        "reason": "identical_content",
+        "kept_instead": "folder"
+      },
+      {
+        "removed": "folder",
+        "reason": "identical_content",
+        "kept_instead": "folder"
+      },
+      {
+        "removed": "folder",
+        "reason": "identical_content",
+        "kept_instead": "folder"
+      },
+      {
+        "removed": "folder",
+        "reason": "identical_content",
+        "kept_instead": "folder"
+      },
+      {
+        "removed": "folder",
+        "reason": "identical_content",
+        "kept_instead": "folder"
+      },
+      {
+        "removed": "folder",
+        "reason": "identical_content",
+        "kept_instead": "folder"
+      },
+      {
+        "removed": "folder-2",
+        "reason": "identical_content",
+        "kept_instead": "folder-2"
+      },
+      {
+        "removed": "folder-check",
+        "reason": "identical_content",
+        "kept_instead": "folder-check"
+      },
+      {
+        "removed": "folder-check",
+        "reason": "identical_content",
+        "kept_instead": "folder-check"
+      },
+      {
+        "removed": "folder-cloud",
+        "reason": "identical_content",
+        "kept_instead": "folder-cloud"
+      },
+      {
+        "removed": "folder-error",
+        "reason": "identical_content",
+        "kept_instead": "folder-error"
+      },
+      {
+        "removed": "folder-favourite-bookmark",
+        "reason": "identical_content",
+        "kept_instead": "folder-favourite-bookmark"
+      },
+      {
+        "removed": "folder-favourite-star",
+        "reason": "identical_content",
+        "kept_instead": "folder-favourite-star"
+      },
+      {
+        "removed": "folder-favourite-star",
+        "reason": "identical_content",
+        "kept_instead": "folder-favourite-star"
+      },
+      {
+        "removed": "folder-open",
+        "reason": "identical_content",
+        "kept_instead": "folder-open"
+      },
+      {
+        "removed": "folder-open",
+        "reason": "identical_content",
+        "kept_instead": "folder-open"
+      },
+      {
+        "removed": "folder-path-connect",
+        "reason": "identical_content",
+        "kept_instead": "folder-path-connect"
+      },
+      {
+        "removed": "folder-path-connect",
+        "reason": "identical_content",
+        "kept_instead": "folder-path-connect"
+      },
+      {
+        "removed": "folder-security",
+        "reason": "identical_content",
+        "kept_instead": "folder-security"
+      },
+      {
+        "removed": "folder-with-files",
+        "reason": "identical_content",
+        "kept_instead": "folder-with-files"
+      },
+      {
+        "removed": "folder-with-files",
+        "reason": "identical_content",
+        "kept_instead": "folder-with-files"
+      },
+      {
+        "removed": "Food",
+        "reason": "identical_content",
+        "kept_instead": "Food"
+      },
+      {
+        "removed": "Food",
+        "reason": "identical_content",
+        "kept_instead": "Food"
+      },
+      {
+        "removed": "Food",
+        "reason": "identical_content",
+        "kept_instead": "Food"
+      },
+      {
+        "removed": "Food",
+        "reason": "identical_content",
+        "kept_instead": "Food"
+      },
+      {
+        "removed": "Food",
+        "reason": "identical_content",
+        "kept_instead": "Food"
+      },
+      {
+        "removed": "gift",
+        "reason": "identical_content",
+        "kept_instead": "gift"
+      },
+      {
+        "removed": "gift",
+        "reason": "identical_content",
+        "kept_instead": "gift"
+      },
+      {
+        "removed": "gift",
+        "reason": "identical_content",
+        "kept_instead": "gift"
+      },
+      {
+        "removed": "gift",
+        "reason": "identical_content",
+        "kept_instead": "gift"
+      },
+      {
+        "removed": "gift",
+        "reason": "identical_content",
+        "kept_instead": "gift"
+      },
+      {
+        "removed": "gift",
+        "reason": "identical_content",
+        "kept_instead": "gift"
+      },
+      {
+        "removed": "gift",
+        "reason": "identical_content",
+        "kept_instead": "gift"
+      },
+      {
+        "removed": "alien",
+        "reason": "identical_content",
+        "kept_instead": "alien"
+      },
+      {
+        "removed": "alien",
+        "reason": "identical_content",
+        "kept_instead": "alien"
+      },
+      {
+        "removed": "alien-monster",
+        "reason": "identical_content",
+        "kept_instead": "alien-monster"
+      },
+      {
+        "removed": "ambulance",
+        "reason": "identical_content",
+        "kept_instead": "ambulance"
+      },
+      {
+        "removed": "ambulance",
+        "reason": "identical_content",
+        "kept_instead": "ambulance"
+      },
+      {
+        "removed": "american-football",
+        "reason": "identical_content",
+        "kept_instead": "american-football"
+      },
+      {
+        "removed": "amphora",
+        "reason": "identical_content",
+        "kept_instead": "amphora"
+      },
+      {
+        "removed": "announce",
+        "reason": "identical_content",
+        "kept_instead": "announce"
+      },
+      {
+        "removed": "bake",
+        "reason": "identical_content",
+        "kept_instead": "bake"
+      },
+      {
+        "removed": "balance",
+        "reason": "identical_content",
+        "kept_instead": "balance"
+      },
+      {
+        "removed": "black",
+        "reason": "identical_content",
+        "kept_instead": "black"
+      },
+      {
+        "removed": "browser",
+        "reason": "identical_content",
+        "kept_instead": "browser"
+      },
+      {
+        "removed": "building",
+        "reason": "identical_content",
+        "kept_instead": "building"
+      },
+      {
+        "removed": "bulb",
+        "reason": "identical_content",
+        "kept_instead": "bulb"
+      },
+      {
+        "removed": "calculator",
+        "reason": "identical_content",
+        "kept_instead": "calculator"
+      },
+      {
+        "removed": "chair",
+        "reason": "identical_content",
+        "kept_instead": "chair"
+      },
+      {
+        "removed": "champayne-glass",
+        "reason": "identical_content",
+        "kept_instead": "champayne-glass"
+      },
+      {
+        "removed": "maya",
+        "reason": "identical_content",
+        "kept_instead": "maya"
+      },
+      {
+        "removed": "music-note",
+        "reason": "identical_content",
+        "kept_instead": "music-note"
+      },
+      {
+        "removed": "pharmacy",
+        "reason": "identical_content",
+        "kept_instead": "pharmacy"
+      },
+      {
+        "removed": "skyline-line-buildings",
+        "reason": "identical_content",
+        "kept_instead": "skyline-line-buildings"
+      },
+      {
+        "removed": "skyline-line-buildings",
+        "reason": "identical_content",
+        "kept_instead": "skyline-line-buildings"
+      },
+      {
+        "removed": "tie",
+        "reason": "identical_content",
+        "kept_instead": "tie"
+      },
+      {
+        "removed": "Health",
+        "reason": "identical_content",
+        "kept_instead": "Health"
+      },
+      {
+        "removed": "Health",
+        "reason": "identical_content",
+        "kept_instead": "Health"
+      },
+      {
+        "removed": "Health",
+        "reason": "identical_content",
+        "kept_instead": "Health"
+      },
+      {
+        "removed": "Health",
+        "reason": "identical_content",
+        "kept_instead": "Health"
+      },
+      {
+        "removed": "Health",
+        "reason": "identical_content",
+        "kept_instead": "Health"
+      },
+      {
+        "removed": "Health",
+        "reason": "identical_content",
+        "kept_instead": "Health"
+      },
+      {
+        "removed": "Health",
+        "reason": "identical_content",
+        "kept_instead": "Health"
+      },
+      {
+        "removed": "Health",
+        "reason": "identical_content",
+        "kept_instead": "Health"
+      },
+      {
+        "removed": "Health",
+        "reason": "identical_content",
+        "kept_instead": "Health"
+      },
+      {
+        "removed": "Health",
+        "reason": "identical_content",
+        "kept_instead": "Health"
+      },
+      {
+        "removed": "Health",
+        "reason": "identical_content",
+        "kept_instead": "Health"
+      },
+      {
+        "removed": "Health",
+        "reason": "identical_content",
+        "kept_instead": "Health"
+      },
+      {
+        "removed": "Health",
+        "reason": "identical_content",
+        "kept_instead": "Health"
+      },
+      {
+        "removed": "Health",
+        "reason": "identical_content",
+        "kept_instead": "Health"
+      },
+      {
+        "removed": "Health",
+        "reason": "identical_content",
+        "kept_instead": "Health"
+      },
+      {
+        "removed": "Health",
+        "reason": "identical_content",
+        "kept_instead": "Health"
+      },
+      {
+        "removed": "Health",
+        "reason": "identical_content",
+        "kept_instead": "Health"
+      },
+      {
+        "removed": "Health",
+        "reason": "identical_content",
+        "kept_instead": "Health"
+      },
+      {
+        "removed": "Health",
+        "reason": "identical_content",
+        "kept_instead": "Health"
+      },
+      {
+        "removed": "Health",
+        "reason": "identical_content",
+        "kept_instead": "Health"
+      },
+      {
+        "removed": "Health",
+        "reason": "identical_content",
+        "kept_instead": "Health"
+      },
+      {
+        "removed": "Health",
+        "reason": "identical_content",
+        "kept_instead": "Health"
+      },
+      {
+        "removed": "Health",
+        "reason": "identical_content",
+        "kept_instead": "Health"
+      },
+      {
+        "removed": "Health",
+        "reason": "identical_content",
+        "kept_instead": "Health"
+      },
+      {
+        "removed": "Health",
+        "reason": "identical_content",
+        "kept_instead": "Health"
+      },
+      {
+        "removed": "Health",
+        "reason": "identical_content",
+        "kept_instead": "Health"
+      },
+      {
+        "removed": "Health",
+        "reason": "identical_content",
+        "kept_instead": "Health"
+      },
+      {
+        "removed": "Health",
+        "reason": "identical_content",
+        "kept_instead": "Health"
+      },
+      {
+        "removed": "Health",
+        "reason": "identical_content",
+        "kept_instead": "Health"
+      },
+      {
+        "removed": "Health",
+        "reason": "identical_content",
+        "kept_instead": "Health"
+      },
+      {
+        "removed": "Health First Weight Scale",
+        "reason": "identical_content",
+        "kept_instead": "Health First Weight Scale"
+      },
+      {
+        "removed": "Health First Weight Scale",
+        "reason": "identical_content",
+        "kept_instead": "Health First Weight Scale"
+      },
+      {
+        "removed": "Image",
+        "reason": "identical_content",
+        "kept_instead": "Image"
+      },
+      {
+        "removed": "Image",
+        "reason": "identical_content",
+        "kept_instead": "Image"
+      },
+      {
+        "removed": "Image",
+        "reason": "identical_content",
+        "kept_instead": "Image"
+      },
+      {
+        "removed": "Image",
+        "reason": "identical_content",
+        "kept_instead": "Image"
+      },
+      {
+        "removed": "Image",
+        "reason": "identical_content",
+        "kept_instead": "Image"
+      },
+      {
+        "removed": "Image",
+        "reason": "identical_content",
+        "kept_instead": "Image"
+      },
+      {
+        "removed": "Image",
+        "reason": "identical_content",
+        "kept_instead": "Image"
+      },
+      {
+        "removed": "Image",
+        "reason": "identical_content",
+        "kept_instead": "Image"
+      },
+      {
+        "removed": "Image",
+        "reason": "identical_content",
+        "kept_instead": "Image"
+      },
+      {
+        "removed": "Image",
+        "reason": "identical_content",
+        "kept_instead": "Image"
+      },
+      {
+        "removed": "Image",
+        "reason": "identical_content",
+        "kept_instead": "Image"
+      },
+      {
+        "removed": "Image",
+        "reason": "identical_content",
+        "kept_instead": "Image"
+      },
+      {
+        "removed": "Image",
+        "reason": "identical_content",
+        "kept_instead": "Image"
+      },
+      {
+        "removed": "Image",
+        "reason": "identical_content",
+        "kept_instead": "Image"
+      },
+      {
+        "removed": "Image",
+        "reason": "identical_content",
+        "kept_instead": "Image"
+      },
+      {
+        "removed": "Image",
+        "reason": "identical_content",
+        "kept_instead": "Image"
+      },
+      {
+        "removed": "Image 1",
+        "reason": "identical_content",
+        "kept_instead": "Image 1"
+      },
+      {
+        "removed": "Image 1",
+        "reason": "identical_content",
+        "kept_instead": "Image 1"
+      },
+      {
+        "removed": "Image 1",
+        "reason": "identical_content",
+        "kept_instead": "Image 1"
+      },
+      {
+        "removed": "Image Picture",
+        "reason": "identical_content",
+        "kept_instead": "Image Picture"
+      },
+      {
+        "removed": "Lock",
+        "reason": "identical_content",
+        "kept_instead": "Lock"
+      },
+      {
+        "removed": "Lock",
+        "reason": "identical_content",
+        "kept_instead": "Lock"
+      },
+      {
+        "removed": "Lock",
+        "reason": "identical_content",
+        "kept_instead": "Lock"
+      },
+      {
+        "removed": "Lock",
+        "reason": "identical_content",
+        "kept_instead": "Lock"
+      },
+      {
+        "removed": "Lock",
+        "reason": "identical_content",
+        "kept_instead": "Lock"
+      },
+      {
+        "removed": "Lock",
+        "reason": "identical_content",
+        "kept_instead": "Lock"
+      },
+      {
+        "removed": "Lock",
+        "reason": "identical_content",
+        "kept_instead": "Lock"
+      },
+      {
+        "removed": "Lock Keyhole",
+        "reason": "identical_content",
+        "kept_instead": "Lock Keyhole"
+      },
+      {
+        "removed": "Lock Keyhole",
+        "reason": "identical_content",
+        "kept_instead": "Lock Keyhole"
+      },
+      {
+        "removed": "Lock Keyhole",
+        "reason": "identical_content",
+        "kept_instead": "Lock Keyhole"
+      },
+      {
+        "removed": "Lock Keyhole",
+        "reason": "identical_content",
+        "kept_instead": "Lock Keyhole"
+      },
+      {
+        "removed": "Lock Keyhole Minimalistic",
+        "reason": "identical_content",
+        "kept_instead": "Lock Keyhole Minimalistic"
+      },
+      {
+        "removed": "Lock Keyhole Minimalistic",
+        "reason": "identical_content",
+        "kept_instead": "Lock Keyhole Minimalistic"
+      },
+      {
+        "removed": "Lock Keyhole Minimalistic",
+        "reason": "identical_content",
+        "kept_instead": "Lock Keyhole Minimalistic"
+      },
+      {
+        "removed": "Lock Keyhole Minimalistic",
+        "reason": "identical_content",
+        "kept_instead": "Lock Keyhole Minimalistic"
+      },
+      {
+        "removed": "Lock Keyhole Minimalistic Unlocked",
+        "reason": "identical_content",
+        "kept_instead": "Lock Keyhole Minimalistic Unlocked"
+      },
+      {
+        "removed": "Lock Keyhole Minimalistic Unlocked",
+        "reason": "identical_content",
+        "kept_instead": "Lock Keyhole Minimalistic Unlocked"
+      },
+      {
+        "removed": "Lock Keyhole Minimalistic Unlocked",
+        "reason": "identical_content",
+        "kept_instead": "Lock Keyhole Minimalistic Unlocked"
+      },
+      {
+        "removed": "Lock Keyhole Minimalistic Unlocked",
+        "reason": "identical_content",
+        "kept_instead": "Lock Keyhole Minimalistic Unlocked"
+      },
+      {
+        "removed": "Lock Keyhole Unlocked",
+        "reason": "identical_content",
+        "kept_instead": "Lock Keyhole Unlocked"
+      },
+      {
+        "removed": "Lock Keyhole Unlocked",
+        "reason": "identical_content",
+        "kept_instead": "Lock Keyhole Unlocked"
+      },
+      {
+        "removed": "Lock Keyhole Unlocked",
+        "reason": "identical_content",
+        "kept_instead": "Lock Keyhole Unlocked"
+      },
+      {
+        "removed": "Lock Keyhole Unlocked",
+        "reason": "identical_content",
+        "kept_instead": "Lock Keyhole Unlocked"
+      },
+      {
+        "removed": "Lock Password",
+        "reason": "identical_content",
+        "kept_instead": "Lock Password"
+      },
+      {
+        "removed": "Lock Password",
+        "reason": "identical_content",
+        "kept_instead": "Lock Password"
+      },
+      {
+        "removed": "Lock Password",
+        "reason": "identical_content",
+        "kept_instead": "Lock Password"
+      },
+      {
+        "removed": "Lock Password",
+        "reason": "identical_content",
+        "kept_instead": "Lock Password"
+      },
+      {
+        "removed": "Lock Password Unlocked",
+        "reason": "identical_content",
+        "kept_instead": "Lock Password Unlocked"
+      },
+      {
+        "removed": "Lock Password Unlocked",
+        "reason": "identical_content",
+        "kept_instead": "Lock Password Unlocked"
+      },
+      {
+        "removed": "Lock Password Unlocked",
+        "reason": "identical_content",
+        "kept_instead": "Lock Password Unlocked"
+      },
+      {
+        "removed": "Lock Password Unlocked",
+        "reason": "identical_content",
+        "kept_instead": "Lock Password Unlocked"
+      },
+      {
+        "removed": "Lock Unlocked",
+        "reason": "identical_content",
+        "kept_instead": "Lock Unlocked"
+      },
+      {
+        "removed": "Lock Unlocked",
+        "reason": "identical_content",
+        "kept_instead": "Lock Unlocked"
+      },
+      {
+        "removed": "Lock Unlocked",
+        "reason": "identical_content",
+        "kept_instead": "Lock Unlocked"
+      },
+      {
+        "removed": "Lock Unlocked",
+        "reason": "identical_content",
+        "kept_instead": "Lock Unlocked"
+      },
+      {
+        "removed": "tooth",
+        "reason": "identical_content",
+        "kept_instead": "tooth"
+      },
+      {
+        "removed": "tooth-rotate",
+        "reason": "identical_content",
+        "kept_instead": "tooth-rotate"
+      },
+      {
+        "removed": "Music",
+        "reason": "identical_content",
+        "kept_instead": "Music"
+      },
+      {
+        "removed": "Music",
+        "reason": "identical_content",
+        "kept_instead": "Music"
+      },
+      {
+        "removed": "Music Library",
+        "reason": "identical_content",
+        "kept_instead": "Music Library"
+      },
+      {
+        "removed": "Music Library",
+        "reason": "identical_content",
+        "kept_instead": "Music Library"
+      },
+      {
+        "removed": "Music Library",
+        "reason": "identical_content",
+        "kept_instead": "Music Library"
+      },
+      {
+        "removed": "Music Library",
+        "reason": "identical_content",
+        "kept_instead": "Music Library"
+      },
+      {
+        "removed": "Music Library 2",
+        "reason": "identical_content",
+        "kept_instead": "Music Library 2"
+      },
+      {
+        "removed": "Music Library 2",
+        "reason": "identical_content",
+        "kept_instead": "Music Library 2"
+      },
+      {
+        "removed": "Music Library 2",
+        "reason": "identical_content",
+        "kept_instead": "Music Library 2"
+      },
+      {
+        "removed": "Music Library 2",
+        "reason": "identical_content",
+        "kept_instead": "Music Library 2"
+      },
+      {
+        "removed": "Music Note",
+        "reason": "identical_content",
+        "kept_instead": "Music Note"
+      },
+      {
+        "removed": "Music Note",
+        "reason": "identical_content",
+        "kept_instead": "Music Note"
+      },
+      {
+        "removed": "Music Note",
+        "reason": "identical_content",
+        "kept_instead": "Music Note"
+      },
+      {
+        "removed": "Music Note",
+        "reason": "identical_content",
+        "kept_instead": "Music Note"
+      },
+      {
+        "removed": "Music Note",
+        "reason": "identical_content",
+        "kept_instead": "Music Note"
+      },
+      {
+        "removed": "Music Note 2",
+        "reason": "identical_content",
+        "kept_instead": "Music Note 2"
+      },
+      {
+        "removed": "Music Note 2",
+        "reason": "identical_content",
+        "kept_instead": "Music Note 2"
+      },
+      {
+        "removed": "Music Note 2",
+        "reason": "identical_content",
+        "kept_instead": "Music Note 2"
+      },
+      {
+        "removed": "Music Note 2",
+        "reason": "identical_content",
+        "kept_instead": "Music Note 2"
+      },
+      {
+        "removed": "Music Note 3",
+        "reason": "identical_content",
+        "kept_instead": "Music Note 3"
+      },
+      {
+        "removed": "Music Note 3",
+        "reason": "identical_content",
+        "kept_instead": "Music Note 3"
+      },
+      {
+        "removed": "Music Note 3",
+        "reason": "identical_content",
+        "kept_instead": "Music Note 3"
+      },
+      {
+        "removed": "Music Note 3",
+        "reason": "identical_content",
+        "kept_instead": "Music Note 3"
+      },
+      {
+        "removed": "Music Note 4",
+        "reason": "identical_content",
+        "kept_instead": "Music Note 4"
+      },
+      {
+        "removed": "Music Note 4",
+        "reason": "identical_content",
+        "kept_instead": "Music Note 4"
+      },
+      {
+        "removed": "Music Note 4",
+        "reason": "identical_content",
+        "kept_instead": "Music Note 4"
+      },
+      {
+        "removed": "Music Note 4",
+        "reason": "identical_content",
+        "kept_instead": "Music Note 4"
+      },
+      {
+        "removed": "Music Note Slider",
+        "reason": "identical_content",
+        "kept_instead": "Music Note Slider"
+      },
+      {
+        "removed": "Music Note Slider",
+        "reason": "identical_content",
+        "kept_instead": "Music Note Slider"
+      },
+      {
+        "removed": "Music Note Slider",
+        "reason": "identical_content",
+        "kept_instead": "Music Note Slider"
+      },
+      {
+        "removed": "Music Note Slider",
+        "reason": "identical_content",
+        "kept_instead": "Music Note Slider"
+      },
+      {
+        "removed": "Music Note Slider 2",
+        "reason": "identical_content",
+        "kept_instead": "Music Note Slider 2"
+      },
+      {
+        "removed": "Music Note Slider 2",
+        "reason": "identical_content",
+        "kept_instead": "Music Note Slider 2"
+      },
+      {
+        "removed": "Music Note Slider 2",
+        "reason": "identical_content",
+        "kept_instead": "Music Note Slider 2"
+      },
+      {
+        "removed": "Music Note Slider 2",
+        "reason": "identical_content",
+        "kept_instead": "Music Note Slider 2"
+      },
+      {
+        "removed": "Music Notes",
+        "reason": "identical_content",
+        "kept_instead": "Music Notes"
+      },
+      {
+        "removed": "Music Notes",
+        "reason": "identical_content",
+        "kept_instead": "Music Notes"
+      },
+      {
+        "removed": "Music Notes",
+        "reason": "identical_content",
+        "kept_instead": "Music Notes"
+      },
+      {
+        "removed": "Music Notes",
+        "reason": "identical_content",
+        "kept_instead": "Music Notes"
+      },
+      {
+        "removed": "harmonica",
+        "reason": "identical_content",
+        "kept_instead": "harmonica"
+      },
+      {
+        "removed": "leaves",
+        "reason": "identical_content",
+        "kept_instead": "leaves"
+      },
+      {
+        "removed": "leaves",
+        "reason": "identical_content",
+        "kept_instead": "leaves"
+      },
+      {
+        "removed": "leaves",
+        "reason": "identical_content",
+        "kept_instead": "leaves"
+      },
+      {
+        "removed": "leaves",
+        "reason": "identical_content",
+        "kept_instead": "leaves"
+      },
+      {
+        "removed": "leaves",
+        "reason": "identical_content",
+        "kept_instead": "leaves"
+      },
+      {
+        "removed": "leaves",
+        "reason": "identical_content",
+        "kept_instead": "leaves"
+      },
+      {
+        "removed": "tree",
+        "reason": "identical_content",
+        "kept_instead": "tree"
+      },
+      {
+        "removed": "tree",
+        "reason": "identical_content",
+        "kept_instead": "tree"
+      },
+      {
+        "removed": "tree",
+        "reason": "identical_content",
+        "kept_instead": "tree"
+      },
+      {
+        "removed": "tree",
+        "reason": "identical_content",
+        "kept_instead": "tree"
+      },
+      {
+        "removed": "tree",
+        "reason": "identical_content",
+        "kept_instead": "tree"
+      },
+      {
+        "removed": "tree",
+        "reason": "identical_content",
+        "kept_instead": "tree"
+      },
+      {
+        "removed": "tree",
+        "reason": "identical_content",
+        "kept_instead": "tree"
+      },
+      {
+        "removed": "navigation",
+        "reason": "identical_content",
+        "kept_instead": "navigation"
+      },
+      {
+        "removed": "navigation",
+        "reason": "identical_content",
+        "kept_instead": "navigation"
+      },
+      {
+        "removed": "navigation",
+        "reason": "identical_content",
+        "kept_instead": "navigation"
+      },
+      {
+        "removed": "navigation",
+        "reason": "identical_content",
+        "kept_instead": "navigation"
+      },
+      {
+        "removed": "navigation",
+        "reason": "identical_content",
+        "kept_instead": "navigation"
+      },
+      {
+        "removed": "navigation",
+        "reason": "identical_content",
+        "kept_instead": "navigation"
+      },
+      {
+        "removed": "navigation",
+        "reason": "identical_content",
+        "kept_instead": "navigation"
+      },
+      {
+        "removed": "navigation",
+        "reason": "identical_content",
+        "kept_instead": "navigation"
+      },
+      {
+        "removed": "navigation",
+        "reason": "identical_content",
+        "kept_instead": "navigation"
+      },
+      {
+        "removed": "navigation",
+        "reason": "identical_content",
+        "kept_instead": "navigation"
+      },
+      {
+        "removed": "navigation",
+        "reason": "identical_content",
+        "kept_instead": "navigation"
+      },
+      {
+        "removed": "navigation",
+        "reason": "identical_content",
+        "kept_instead": "navigation"
+      },
+      {
+        "removed": "navigation",
+        "reason": "identical_content",
+        "kept_instead": "navigation"
+      },
+      {
+        "removed": "navigation",
+        "reason": "identical_content",
+        "kept_instead": "navigation"
+      },
+      {
+        "removed": "navigation",
+        "reason": "identical_content",
+        "kept_instead": "navigation"
+      },
+      {
+        "removed": "navigation",
+        "reason": "identical_content",
+        "kept_instead": "navigation"
+      },
+      {
+        "removed": "navigation",
+        "reason": "identical_content",
+        "kept_instead": "navigation"
+      },
+      {
+        "removed": "navigation",
+        "reason": "identical_content",
+        "kept_instead": "navigation"
+      },
+      {
+        "removed": "navigation",
+        "reason": "identical_content",
+        "kept_instead": "navigation"
+      },
+      {
+        "removed": "navigation-2",
+        "reason": "identical_content",
+        "kept_instead": "navigation-2"
+      },
+      {
+        "removed": "navigation-circle",
+        "reason": "identical_content",
+        "kept_instead": "navigation-circle"
+      },
+      {
+        "removed": "navigation-ne",
+        "reason": "identical_content",
+        "kept_instead": "navigation-ne"
+      },
+      {
+        "removed": "navigation-nw",
+        "reason": "identical_content",
+        "kept_instead": "navigation-nw"
+      },
+      {
+        "removed": "navigation-rectangle",
+        "reason": "identical_content",
+        "kept_instead": "navigation-rectangle"
+      },
+      {
+        "removed": "notification",
+        "reason": "identical_content",
+        "kept_instead": "notification"
+      },
+      {
+        "removed": "notification",
+        "reason": "identical_content",
+        "kept_instead": "notification"
+      },
+      {
+        "removed": "notification",
+        "reason": "identical_content",
+        "kept_instead": "notification"
+      },
+      {
+        "removed": "notification",
+        "reason": "identical_content",
+        "kept_instead": "notification"
+      },
+      {
+        "removed": "notification",
+        "reason": "identical_content",
+        "kept_instead": "notification"
+      },
+      {
+        "removed": "notification-lines-remove",
+        "reason": "identical_content",
+        "kept_instead": "notification-lines-remove"
+      },
+      {
+        "removed": "notification-lines-remove",
+        "reason": "identical_content",
+        "kept_instead": "notification-lines-remove"
+      },
+      {
+        "removed": "notification-lines-remove",
+        "reason": "identical_content",
+        "kept_instead": "notification-lines-remove"
+      },
+      {
+        "removed": "notification-lines-remove",
+        "reason": "identical_content",
+        "kept_instead": "notification-lines-remove"
+      },
+      {
+        "removed": "notification-lines-remove",
+        "reason": "identical_content",
+        "kept_instead": "notification-lines-remove"
+      },
+      {
+        "removed": "notification-remove",
+        "reason": "identical_content",
+        "kept_instead": "notification-remove"
+      },
+      {
+        "removed": "notification-remove",
+        "reason": "identical_content",
+        "kept_instead": "notification-remove"
+      },
+      {
+        "removed": "notification-remove",
+        "reason": "identical_content",
+        "kept_instead": "notification-remove"
+      },
+      {
+        "removed": "notification-remove",
+        "reason": "identical_content",
+        "kept_instead": "notification-remove"
+      },
+      {
+        "removed": "notification-remove",
+        "reason": "identical_content",
+        "kept_instead": "notification-remove"
+      },
+      {
+        "removed": "notification-unread",
+        "reason": "identical_content",
+        "kept_instead": "notification-unread"
+      },
+      {
+        "removed": "notification-unread",
+        "reason": "identical_content",
+        "kept_instead": "notification-unread"
+      },
+      {
+        "removed": "notification-unread",
+        "reason": "identical_content",
+        "kept_instead": "notification-unread"
+      },
+      {
+        "removed": "notification-unread",
+        "reason": "identical_content",
+        "kept_instead": "notification-unread"
+      },
+      {
+        "removed": "notification-unread",
+        "reason": "identical_content",
+        "kept_instead": "notification-unread"
+      },
+      {
+        "removed": "notification-unread-lines",
+        "reason": "identical_content",
+        "kept_instead": "notification-unread-lines"
+      },
+      {
+        "removed": "notification-unread-lines",
+        "reason": "identical_content",
+        "kept_instead": "notification-unread-lines"
+      },
+      {
+        "removed": "notification-unread-lines",
+        "reason": "identical_content",
+        "kept_instead": "notification-unread-lines"
+      },
+      {
+        "removed": "notification-unread-lines",
+        "reason": "identical_content",
+        "kept_instead": "notification-unread-lines"
+      },
+      {
+        "removed": "notification-unread-lines",
+        "reason": "identical_content",
+        "kept_instead": "notification-unread-lines"
+      },
+      {
+        "removed": "Robot",
+        "reason": "identical_content",
+        "kept_instead": "Robot"
+      },
+      {
+        "removed": "Robot",
+        "reason": "identical_content",
+        "kept_instead": "Robot"
+      },
+      {
+        "removed": "Robot",
+        "reason": "identical_content",
+        "kept_instead": "Robot"
+      },
+      {
+        "removed": "Robot",
+        "reason": "identical_content",
+        "kept_instead": "Robot"
+      },
+      {
+        "removed": "Robot",
+        "reason": "identical_content",
+        "kept_instead": "Robot"
+      },
+      {
+        "removed": "Robot",
+        "reason": "identical_content",
+        "kept_instead": "Robot"
+      },
+      {
+        "removed": "Robot",
+        "reason": "identical_content",
+        "kept_instead": "Robot"
+      },
+      {
+        "removed": "Robot",
+        "reason": "identical_content",
+        "kept_instead": "Robot"
+      },
+      {
+        "removed": "Robot",
+        "reason": "identical_content",
+        "kept_instead": "Robot"
+      },
+      {
+        "removed": "Robot",
+        "reason": "identical_content",
+        "kept_instead": "Robot"
+      },
+      {
+        "removed": "Robot",
+        "reason": "identical_content",
+        "kept_instead": "Robot"
+      },
+      {
+        "removed": "Robot",
+        "reason": "identical_content",
+        "kept_instead": "Robot"
+      },
+      {
+        "removed": "Robot",
+        "reason": "identical_content",
+        "kept_instead": "Robot"
+      },
+      {
+        "removed": "Robot",
+        "reason": "identical_content",
+        "kept_instead": "Robot"
+      },
+      {
+        "removed": "Robot",
+        "reason": "identical_content",
+        "kept_instead": "Robot"
+      },
+      {
+        "removed": "Robot",
+        "reason": "identical_content",
+        "kept_instead": "Robot"
+      },
+      {
+        "removed": "Robot",
+        "reason": "identical_content",
+        "kept_instead": "Robot"
+      },
+      {
+        "removed": "Robot",
+        "reason": "identical_content",
+        "kept_instead": "Robot"
+      },
+      {
+        "removed": "Robot",
+        "reason": "identical_content",
+        "kept_instead": "Robot"
+      },
+      {
+        "removed": "Robot",
+        "reason": "identical_content",
+        "kept_instead": "Robot"
+      },
+      {
+        "removed": "Robot",
+        "reason": "identical_content",
+        "kept_instead": "Robot"
+      },
+      {
+        "removed": "Robot",
+        "reason": "identical_content",
+        "kept_instead": "Robot"
+      },
+      {
+        "removed": "Robot",
+        "reason": "identical_content",
+        "kept_instead": "Robot"
+      },
+      {
+        "removed": "Robot",
+        "reason": "identical_content",
+        "kept_instead": "Robot"
+      },
+      {
+        "removed": "Robot",
+        "reason": "identical_content",
+        "kept_instead": "Robot"
+      },
+      {
+        "removed": "Robot",
+        "reason": "identical_content",
+        "kept_instead": "Robot"
+      },
+      {
+        "removed": "Robot",
+        "reason": "identical_content",
+        "kept_instead": "Robot"
+      },
+      {
+        "removed": "Robot",
+        "reason": "identical_content",
+        "kept_instead": "Robot"
+      },
+      {
+        "removed": "Robot Arm",
+        "reason": "identical_content",
+        "kept_instead": "Robot Arm"
+      },
+      {
+        "removed": "Robot Arm 1",
+        "reason": "identical_content",
+        "kept_instead": "Robot Arm 1"
+      },
+      {
+        "removed": "Robot Face",
+        "reason": "identical_content",
+        "kept_instead": "Robot Face"
+      },
+      {
+        "removed": "Robot Face",
+        "reason": "identical_content",
+        "kept_instead": "Robot Face"
+      },
+      {
+        "removed": "Robot Fill",
+        "reason": "identical_content",
+        "kept_instead": "Robot Fill"
+      },
+      {
+        "removed": "search",
+        "reason": "identical_content",
+        "kept_instead": "search"
+      },
+      {
+        "removed": "search",
+        "reason": "identical_content",
+        "kept_instead": "search"
+      },
+      {
+        "removed": "search",
+        "reason": "identical_content",
+        "kept_instead": "search"
+      },
+      {
+        "removed": "search",
+        "reason": "identical_content",
+        "kept_instead": "search"
+      },
+      {
+        "removed": "search",
+        "reason": "identical_content",
+        "kept_instead": "search"
+      },
+      {
+        "removed": "search",
+        "reason": "identical_content",
+        "kept_instead": "search"
+      },
+      {
+        "removed": "search",
+        "reason": "identical_content",
+        "kept_instead": "search"
+      },
+      {
+        "removed": "search",
+        "reason": "identical_content",
+        "kept_instead": "search"
+      },
+      {
+        "removed": "search",
+        "reason": "identical_content",
+        "kept_instead": "search"
+      },
+      {
+        "removed": "search",
+        "reason": "identical_content",
+        "kept_instead": "search"
+      },
+      {
+        "removed": "search",
+        "reason": "identical_content",
+        "kept_instead": "search"
+      },
+      {
+        "removed": "search",
+        "reason": "identical_content",
+        "kept_instead": "search"
+      },
+      {
+        "removed": "search",
+        "reason": "identical_content",
+        "kept_instead": "search"
+      },
+      {
+        "removed": "search",
+        "reason": "identical_content",
+        "kept_instead": "search"
+      },
+      {
+        "removed": "search",
+        "reason": "identical_content",
+        "kept_instead": "search"
+      },
+      {
+        "removed": "search",
+        "reason": "identical_content",
+        "kept_instead": "search"
+      },
+      {
+        "removed": "search",
+        "reason": "identical_content",
+        "kept_instead": "search"
+      },
+      {
+        "removed": "search-alt",
+        "reason": "identical_content",
+        "kept_instead": "search-alt"
+      },
+      {
+        "removed": "search-alt",
+        "reason": "identical_content",
+        "kept_instead": "search-alt"
+      },
+      {
+        "removed": "search-alt",
+        "reason": "identical_content",
+        "kept_instead": "search-alt"
+      },
+      {
+        "removed": "search-circle",
+        "reason": "identical_content",
+        "kept_instead": "search-circle"
+      },
+      {
+        "removed": "search-circle",
+        "reason": "identical_content",
+        "kept_instead": "search-circle"
+      },
+      {
+        "removed": "search-minus",
+        "reason": "identical_content",
+        "kept_instead": "search-minus"
+      },
+      {
+        "removed": "search-minus",
+        "reason": "identical_content",
+        "kept_instead": "search-minus"
+      },
+      {
+        "removed": "search-plus",
+        "reason": "identical_content",
+        "kept_instead": "search-plus"
+      },
+      {
+        "removed": "search-plus",
+        "reason": "identical_content",
+        "kept_instead": "search-plus"
+      },
+      {
+        "removed": "search-square",
+        "reason": "identical_content",
+        "kept_instead": "search-square"
+      },
+      {
+        "removed": "search-square",
+        "reason": "identical_content",
+        "kept_instead": "search-square"
+      },
+      {
+        "removed": "search-square",
+        "reason": "identical_content",
+        "kept_instead": "search-square"
+      },
+      {
+        "removed": "clock-time-timer-watch",
+        "reason": "identical_content",
+        "kept_instead": "clock-time-timer-watch"
+      },
+      {
+        "removed": "security",
+        "reason": "identical_content",
+        "kept_instead": "security"
+      },
+      {
+        "removed": "security",
+        "reason": "identical_content",
+        "kept_instead": "security"
+      },
+      {
+        "removed": "security",
+        "reason": "identical_content",
+        "kept_instead": "security"
+      },
+      {
+        "removed": "security",
+        "reason": "identical_content",
+        "kept_instead": "security"
+      },
+      {
+        "removed": "security",
+        "reason": "identical_content",
+        "kept_instead": "security"
+      },
+      {
+        "removed": "security",
+        "reason": "identical_content",
+        "kept_instead": "security"
+      },
+      {
+        "removed": "security",
+        "reason": "identical_content",
+        "kept_instead": "security"
+      },
+      {
+        "removed": "security",
+        "reason": "identical_content",
+        "kept_instead": "security"
+      },
+      {
+        "removed": "security",
+        "reason": "identical_content",
+        "kept_instead": "security"
+      },
+      {
+        "removed": "security",
+        "reason": "identical_content",
+        "kept_instead": "security"
+      },
+      {
+        "removed": "security-camera",
+        "reason": "identical_content",
+        "kept_instead": "security-camera"
+      },
+      {
+        "removed": "security-camera",
+        "reason": "identical_content",
+        "kept_instead": "security-camera"
+      },
+      {
+        "removed": "security-camera",
+        "reason": "identical_content",
+        "kept_instead": "security-camera"
+      },
+      {
+        "removed": "security-camera",
+        "reason": "identical_content",
+        "kept_instead": "security-camera"
+      },
+      {
+        "removed": "security-camera",
+        "reason": "identical_content",
+        "kept_instead": "security-camera"
+      },
+      {
+        "removed": "security-camera",
+        "reason": "identical_content",
+        "kept_instead": "security-camera"
+      },
+      {
+        "removed": "security-camera-top",
+        "reason": "identical_content",
+        "kept_instead": "security-camera-top"
+      },
+      {
+        "removed": "security-camera-top",
+        "reason": "identical_content",
+        "kept_instead": "security-camera-top"
+      },
+      {
+        "removed": "security-card",
+        "reason": "identical_content",
+        "kept_instead": "security-card"
+      },
+      {
+        "removed": "security-card",
+        "reason": "identical_content",
+        "kept_instead": "security-card"
+      },
+      {
+        "removed": "security-card",
+        "reason": "identical_content",
+        "kept_instead": "security-card"
+      },
+      {
+        "removed": "security-safe",
+        "reason": "identical_content",
+        "kept_instead": "security-safe"
+      },
+      {
+        "removed": "security-safe",
+        "reason": "identical_content",
+        "kept_instead": "security-safe"
+      },
+      {
+        "removed": "security-safe",
+        "reason": "identical_content",
+        "kept_instead": "security-safe"
+      },
+      {
+        "removed": "security-shield",
+        "reason": "identical_content",
+        "kept_instead": "security-shield"
+      },
+      {
+        "removed": "security-shield",
+        "reason": "identical_content",
+        "kept_instead": "security-shield"
+      },
+      {
+        "removed": "security-time",
+        "reason": "identical_content",
+        "kept_instead": "security-time"
+      },
+      {
+        "removed": "security-time",
+        "reason": "identical_content",
+        "kept_instead": "security-time"
+      },
+      {
+        "removed": "security-time",
+        "reason": "identical_content",
+        "kept_instead": "security-time"
+      },
+      {
+        "removed": "security-user",
+        "reason": "identical_content",
+        "kept_instead": "security-user"
+      },
+      {
+        "removed": "security-user",
+        "reason": "identical_content",
+        "kept_instead": "security-user"
+      },
+      {
+        "removed": "security-user",
+        "reason": "identical_content",
+        "kept_instead": "security-user"
+      },
+      {
+        "removed": "Server",
+        "reason": "identical_content",
+        "kept_instead": "Server"
+      },
+      {
+        "removed": "Server",
+        "reason": "identical_content",
+        "kept_instead": "Server"
+      },
+      {
+        "removed": "Server",
+        "reason": "identical_content",
+        "kept_instead": "Server"
+      },
+      {
+        "removed": "Server",
+        "reason": "identical_content",
+        "kept_instead": "Server"
+      },
+      {
+        "removed": "Server",
+        "reason": "identical_content",
+        "kept_instead": "Server"
+      },
+      {
+        "removed": "Server",
+        "reason": "identical_content",
+        "kept_instead": "Server"
+      },
+      {
+        "removed": "Server",
+        "reason": "identical_content",
+        "kept_instead": "Server"
+      },
+      {
+        "removed": "Server",
+        "reason": "identical_content",
+        "kept_instead": "Server"
+      },
+      {
+        "removed": "Server",
+        "reason": "identical_content",
+        "kept_instead": "Server"
+      },
+      {
+        "removed": "Server",
+        "reason": "identical_content",
+        "kept_instead": "Server"
+      },
+      {
+        "removed": "Server",
+        "reason": "identical_content",
+        "kept_instead": "Server"
+      },
+      {
+        "removed": "Server",
+        "reason": "identical_content",
+        "kept_instead": "Server"
+      },
+      {
+        "removed": "Server",
+        "reason": "identical_content",
+        "kept_instead": "Server"
+      },
+      {
+        "removed": "Server 2",
+        "reason": "identical_content",
+        "kept_instead": "Server 2"
+      },
+      {
+        "removed": "Server 2",
+        "reason": "identical_content",
+        "kept_instead": "Server 2"
+      },
+      {
+        "removed": "Server 2",
+        "reason": "identical_content",
+        "kept_instead": "Server 2"
+      },
+      {
+        "removed": "Server 2",
+        "reason": "identical_content",
+        "kept_instead": "Server 2"
+      },
+      {
+        "removed": "Server 2",
+        "reason": "identical_content",
+        "kept_instead": "Server 2"
+      },
+      {
+        "removed": "Server Minimalistic",
+        "reason": "identical_content",
+        "kept_instead": "Server Minimalistic"
+      },
+      {
+        "removed": "Server Minimalistic",
+        "reason": "identical_content",
+        "kept_instead": "Server Minimalistic"
+      },
+      {
+        "removed": "Server Minimalistic",
+        "reason": "identical_content",
+        "kept_instead": "Server Minimalistic"
+      },
+      {
+        "removed": "Server Minimalistic",
+        "reason": "identical_content",
+        "kept_instead": "Server Minimalistic"
+      },
+      {
+        "removed": "Server Minimalistic",
+        "reason": "identical_content",
+        "kept_instead": "Server Minimalistic"
+      },
+      {
+        "removed": "Server Path",
+        "reason": "identical_content",
+        "kept_instead": "Server Path"
+      },
+      {
+        "removed": "Server Path",
+        "reason": "identical_content",
+        "kept_instead": "Server Path"
+      },
+      {
+        "removed": "Server Path",
+        "reason": "identical_content",
+        "kept_instead": "Server Path"
+      },
+      {
+        "removed": "Server Path",
+        "reason": "identical_content",
+        "kept_instead": "Server Path"
+      },
+      {
+        "removed": "Server Path",
+        "reason": "identical_content",
+        "kept_instead": "Server Path"
+      },
+      {
+        "removed": "Server Square",
+        "reason": "identical_content",
+        "kept_instead": "Server Square"
+      },
+      {
+        "removed": "Server Square",
+        "reason": "identical_content",
+        "kept_instead": "Server Square"
+      },
+      {
+        "removed": "Server Square",
+        "reason": "identical_content",
+        "kept_instead": "Server Square"
+      },
+      {
+        "removed": "Server Square",
+        "reason": "identical_content",
+        "kept_instead": "Server Square"
+      },
+      {
+        "removed": "Server Square",
+        "reason": "identical_content",
+        "kept_instead": "Server Square"
+      },
+      {
+        "removed": "Server Square Cloud",
+        "reason": "identical_content",
+        "kept_instead": "Server Square Cloud"
+      },
+      {
+        "removed": "Server Square Cloud",
+        "reason": "identical_content",
+        "kept_instead": "Server Square Cloud"
+      },
+      {
+        "removed": "Server Square Cloud",
+        "reason": "identical_content",
+        "kept_instead": "Server Square Cloud"
+      },
+      {
+        "removed": "Server Square Cloud",
+        "reason": "identical_content",
+        "kept_instead": "Server Square Cloud"
+      },
+      {
+        "removed": "Server Square Cloud",
+        "reason": "identical_content",
+        "kept_instead": "Server Square Cloud"
+      },
+      {
+        "removed": "Server Square Update",
+        "reason": "identical_content",
+        "kept_instead": "Server Square Update"
+      },
+      {
+        "removed": "Server Square Update",
+        "reason": "identical_content",
+        "kept_instead": "Server Square Update"
+      },
+      {
+        "removed": "Server Square Update",
+        "reason": "identical_content",
+        "kept_instead": "Server Square Update"
+      },
+      {
+        "removed": "Server Square Update",
+        "reason": "identical_content",
+        "kept_instead": "Server Square Update"
+      },
+      {
+        "removed": "Server Square Update",
+        "reason": "identical_content",
+        "kept_instead": "Server Square Update"
+      },
+      {
+        "removed": "settings",
+        "reason": "identical_content",
+        "kept_instead": "settings"
+      },
+      {
+        "removed": "settings",
+        "reason": "identical_content",
+        "kept_instead": "settings"
+      },
+      {
+        "removed": "settings",
+        "reason": "identical_content",
+        "kept_instead": "settings"
+      },
+      {
+        "removed": "settings",
+        "reason": "identical_content",
+        "kept_instead": "settings"
+      },
+      {
+        "removed": "settings",
+        "reason": "identical_content",
+        "kept_instead": "settings"
+      },
+      {
+        "removed": "settings",
+        "reason": "identical_content",
+        "kept_instead": "settings"
+      },
+      {
+        "removed": "settings",
+        "reason": "identical_content",
+        "kept_instead": "settings"
+      },
+      {
+        "removed": "settings",
+        "reason": "identical_content",
+        "kept_instead": "settings"
+      },
+      {
+        "removed": "settings",
+        "reason": "identical_content",
+        "kept_instead": "settings"
+      },
+      {
+        "removed": "settings",
+        "reason": "identical_content",
+        "kept_instead": "settings"
+      },
+      {
+        "removed": "settings",
+        "reason": "identical_content",
+        "kept_instead": "settings"
+      },
+      {
+        "removed": "settings",
+        "reason": "identical_content",
+        "kept_instead": "settings"
+      },
+      {
+        "removed": "settings",
+        "reason": "identical_content",
+        "kept_instead": "settings"
+      },
+      {
+        "removed": "settings",
+        "reason": "identical_content",
+        "kept_instead": "settings"
+      },
+      {
+        "removed": "settings",
+        "reason": "identical_content",
+        "kept_instead": "settings"
+      },
+      {
+        "removed": "settings",
+        "reason": "identical_content",
+        "kept_instead": "settings"
+      },
+      {
+        "removed": "settings",
+        "reason": "identical_content",
+        "kept_instead": "settings"
+      },
+      {
+        "removed": "settings",
+        "reason": "identical_content",
+        "kept_instead": "settings"
+      },
+      {
+        "removed": "settings",
+        "reason": "identical_content",
+        "kept_instead": "settings"
+      },
+      {
+        "removed": "settings",
+        "reason": "identical_content",
+        "kept_instead": "settings"
+      },
+      {
+        "removed": "settings",
+        "reason": "identical_content",
+        "kept_instead": "settings"
+      },
+      {
+        "removed": "settings",
+        "reason": "identical_content",
+        "kept_instead": "settings"
+      },
+      {
+        "removed": "settings",
+        "reason": "identical_content",
+        "kept_instead": "settings"
+      },
+      {
+        "removed": "settings",
+        "reason": "identical_content",
+        "kept_instead": "settings"
+      },
+      {
+        "removed": "settings",
+        "reason": "identical_content",
+        "kept_instead": "settings"
+      },
+      {
+        "removed": "settings",
+        "reason": "identical_content",
+        "kept_instead": "settings"
+      },
+      {
+        "removed": "settings",
+        "reason": "identical_content",
+        "kept_instead": "settings"
+      },
+      {
+        "removed": "settings",
+        "reason": "identical_content",
+        "kept_instead": "settings"
+      },
+      {
+        "removed": "settings",
+        "reason": "identical_content",
+        "kept_instead": "settings"
+      },
+      {
+        "removed": "settings-2",
+        "reason": "identical_content",
+        "kept_instead": "settings-2"
+      },
+      {
+        "removed": "settings-2",
+        "reason": "identical_content",
+        "kept_instead": "settings-2"
+      },
+      {
+        "removed": "settings-2",
+        "reason": "identical_content",
+        "kept_instead": "settings-2"
+      },
+      {
+        "removed": "settings-2",
+        "reason": "identical_content",
+        "kept_instead": "settings-2"
+      },
+      {
+        "removed": "settings-minimalistic",
+        "reason": "identical_content",
+        "kept_instead": "settings-minimalistic"
+      },
+      {
+        "removed": "settings-minimalistic",
+        "reason": "identical_content",
+        "kept_instead": "settings-minimalistic"
+      },
+      {
+        "removed": "settings-minimalistic",
+        "reason": "identical_content",
+        "kept_instead": "settings-minimalistic"
+      },
+      {
+        "removed": "settings-minimalistic",
+        "reason": "identical_content",
+        "kept_instead": "settings-minimalistic"
+      },
+      {
+        "removed": "settings-minimalistic",
+        "reason": "identical_content",
+        "kept_instead": "settings-minimalistic"
+      },
+      {
+        "removed": "Shield",
+        "reason": "identical_content",
+        "kept_instead": "Shield"
+      },
+      {
+        "removed": "Shield",
+        "reason": "identical_content",
+        "kept_instead": "Shield"
+      },
+      {
+        "removed": "Shield",
+        "reason": "identical_content",
+        "kept_instead": "Shield"
+      },
+      {
+        "removed": "Shield",
+        "reason": "identical_content",
+        "kept_instead": "Shield"
+      },
+      {
+        "removed": "Shield Check",
+        "reason": "identical_content",
+        "kept_instead": "Shield Check"
+      },
+      {
+        "removed": "Shield Check",
+        "reason": "identical_content",
+        "kept_instead": "Shield Check"
+      },
+      {
+        "removed": "Shield Check",
+        "reason": "identical_content",
+        "kept_instead": "Shield Check"
+      },
+      {
+        "removed": "Shield Cross",
+        "reason": "identical_content",
+        "kept_instead": "Shield Cross"
+      },
+      {
+        "removed": "Shield Keyhole",
+        "reason": "identical_content",
+        "kept_instead": "Shield Keyhole"
+      },
+      {
+        "removed": "Shield Keyhole",
+        "reason": "identical_content",
+        "kept_instead": "Shield Keyhole"
+      },
+      {
+        "removed": "Shield Keyhole Minimalistic",
+        "reason": "identical_content",
+        "kept_instead": "Shield Keyhole Minimalistic"
+      },
+      {
+        "removed": "Shield Minimalistic",
+        "reason": "identical_content",
+        "kept_instead": "Shield Minimalistic"
+      },
+      {
+        "removed": "Shield Minus",
+        "reason": "identical_content",
+        "kept_instead": "Shield Minus"
+      },
+      {
+        "removed": "Shield Minus",
+        "reason": "identical_content",
+        "kept_instead": "Shield Minus"
+      },
+      {
+        "removed": "Shield Network",
+        "reason": "identical_content",
+        "kept_instead": "Shield Network"
+      },
+      {
+        "removed": "Shield Plus",
+        "reason": "identical_content",
+        "kept_instead": "Shield Plus"
+      },
+      {
+        "removed": "Shield Plus",
+        "reason": "identical_content",
+        "kept_instead": "Shield Plus"
+      },
+      {
+        "removed": "Shield Plus",
+        "reason": "identical_content",
+        "kept_instead": "Shield Plus"
+      },
+      {
+        "removed": "Shield Star",
+        "reason": "identical_content",
+        "kept_instead": "Shield Star"
+      },
+      {
+        "removed": "Shield Star",
+        "reason": "identical_content",
+        "kept_instead": "Shield Star"
+      },
+      {
+        "removed": "Shield Up",
+        "reason": "identical_content",
+        "kept_instead": "Shield Up"
+      },
+      {
+        "removed": "Shield Up",
+        "reason": "identical_content",
+        "kept_instead": "Shield Up"
+      },
+      {
+        "removed": "Shield User",
+        "reason": "identical_content",
+        "kept_instead": "Shield User"
+      },
+      {
+        "removed": "Shield User",
+        "reason": "identical_content",
+        "kept_instead": "Shield User"
+      },
+      {
+        "removed": "Shield Warning",
+        "reason": "identical_content",
+        "kept_instead": "Shield Warning"
+      },
+      {
+        "removed": "Shield Warning",
+        "reason": "identical_content",
+        "kept_instead": "Shield Warning"
+      },
+      {
+        "removed": "avatar-boy",
+        "reason": "identical_content",
+        "kept_instead": "avatar-boy"
+      },
+      {
+        "removed": "avatar-girl",
+        "reason": "identical_content",
+        "kept_instead": "avatar-girl"
+      },
+      {
+        "removed": "avatar-girl",
+        "reason": "identical_content",
+        "kept_instead": "avatar-girl"
+      },
+      {
+        "removed": "avatar-girl",
+        "reason": "identical_content",
+        "kept_instead": "avatar-girl"
+      },
+      {
+        "removed": "avatar-girl",
+        "reason": "identical_content",
+        "kept_instead": "avatar-girl"
+      },
+      {
+        "removed": "avatar-girl",
+        "reason": "identical_content",
+        "kept_instead": "avatar-girl"
+      },
+      {
+        "removed": "social-behance",
+        "reason": "identical_content",
+        "kept_instead": "social-behance"
+      },
+      {
+        "removed": "social-dribbble",
+        "reason": "identical_content",
+        "kept_instead": "social-dribbble"
+      },
+      {
+        "removed": "social-facebook",
+        "reason": "identical_content",
+        "kept_instead": "social-facebook"
+      },
+      {
+        "removed": "social-facebook",
+        "reason": "identical_content",
+        "kept_instead": "social-facebook"
+      },
+      {
+        "removed": "social-github",
+        "reason": "identical_content",
+        "kept_instead": "social-github"
+      },
+      {
+        "removed": "social-linkedin",
+        "reason": "identical_content",
+        "kept_instead": "social-linkedin"
+      },
+      {
+        "removed": "social-linkedin",
+        "reason": "identical_content",
+        "kept_instead": "social-linkedin"
+      },
+      {
+        "removed": "social-twitter",
+        "reason": "identical_content",
+        "kept_instead": "social-twitter"
+      },
+      {
+        "removed": "avatar",
+        "reason": "identical_content",
+        "kept_instead": "avatar"
+      },
+      {
+        "removed": "avatar",
+        "reason": "identical_content",
+        "kept_instead": "avatar"
+      },
+      {
+        "removed": "avatar",
+        "reason": "identical_content",
+        "kept_instead": "avatar"
+      },
+      {
+        "removed": "avatar",
+        "reason": "identical_content",
+        "kept_instead": "avatar"
+      },
+      {
+        "removed": "avatar-portrait",
+        "reason": "identical_content",
+        "kept_instead": "avatar-portrait"
+      },
+      {
+        "removed": "avatar-portrait",
+        "reason": "identical_content",
+        "kept_instead": "avatar-portrait"
+      },
+      {
+        "removed": "brush",
+        "reason": "identical_content",
+        "kept_instead": "brush"
+      },
+      {
+        "removed": "clip",
+        "reason": "identical_content",
+        "kept_instead": "clip"
+      },
+      {
+        "removed": "card",
+        "reason": "identical_content",
+        "kept_instead": "card"
+      },
+      {
+        "removed": "cart-shop-sell-buy",
+        "reason": "identical_content",
+        "kept_instead": "cart-shop-sell-buy"
+      },
+      {
+        "removed": "traffic-and-transportation",
+        "reason": "identical_content",
+        "kept_instead": "traffic-and-transportation"
+      },
+      {
+        "removed": "traffic-and-transportation",
+        "reason": "identical_content",
+        "kept_instead": "traffic-and-transportation"
+      },
+      {
+        "removed": "traffic-and-transportation",
+        "reason": "identical_content",
+        "kept_instead": "traffic-and-transportation"
+      },
+      {
+        "removed": "traffic-and-transportation",
+        "reason": "identical_content",
+        "kept_instead": "traffic-and-transportation"
+      },
+      {
+        "removed": "traffic-and-transportation",
+        "reason": "identical_content",
+        "kept_instead": "traffic-and-transportation"
+      },
+      {
+        "removed": "upload",
+        "reason": "identical_content",
+        "kept_instead": "upload"
+      },
+      {
+        "removed": "upload",
+        "reason": "identical_content",
+        "kept_instead": "upload"
+      },
+      {
+        "removed": "upload",
+        "reason": "identical_content",
+        "kept_instead": "upload"
+      },
+      {
+        "removed": "upload",
+        "reason": "identical_content",
+        "kept_instead": "upload"
+      },
+      {
+        "removed": "upload",
+        "reason": "identical_content",
+        "kept_instead": "upload"
+      },
+      {
+        "removed": "upload",
+        "reason": "identical_content",
+        "kept_instead": "upload"
+      },
+      {
+        "removed": "upload",
+        "reason": "identical_content",
+        "kept_instead": "upload"
+      },
+      {
+        "removed": "upload",
+        "reason": "identical_content",
+        "kept_instead": "upload"
+      },
+      {
+        "removed": "upload",
+        "reason": "identical_content",
+        "kept_instead": "upload"
+      },
+      {
+        "removed": "upload",
+        "reason": "identical_content",
+        "kept_instead": "upload"
+      },
+      {
+        "removed": "upload",
+        "reason": "identical_content",
+        "kept_instead": "upload"
+      },
+      {
+        "removed": "upload",
+        "reason": "identical_content",
+        "kept_instead": "upload"
+      },
+      {
+        "removed": "upload",
+        "reason": "identical_content",
+        "kept_instead": "upload"
+      },
+      {
+        "removed": "upload",
+        "reason": "identical_content",
+        "kept_instead": "upload"
+      },
+      {
+        "removed": "upload",
+        "reason": "identical_content",
+        "kept_instead": "upload"
+      },
+      {
+        "removed": "upload",
+        "reason": "identical_content",
+        "kept_instead": "upload"
+      },
+      {
+        "removed": "upload",
+        "reason": "identical_content",
+        "kept_instead": "upload"
+      },
+      {
+        "removed": "upload",
+        "reason": "identical_content",
+        "kept_instead": "upload"
+      },
+      {
+        "removed": "upload-minimalistic",
+        "reason": "identical_content",
+        "kept_instead": "upload-minimalistic"
+      },
+      {
+        "removed": "upload-minimalistic",
+        "reason": "identical_content",
+        "kept_instead": "upload-minimalistic"
+      },
+      {
+        "removed": "upload-minimalistic",
+        "reason": "identical_content",
+        "kept_instead": "upload-minimalistic"
+      },
+      {
+        "removed": "upload-minimalistic",
+        "reason": "identical_content",
+        "kept_instead": "upload-minimalistic"
+      },
+      {
+        "removed": "upload-minimalistic",
+        "reason": "identical_content",
+        "kept_instead": "upload-minimalistic"
+      },
+      {
+        "removed": "upload-square",
+        "reason": "identical_content",
+        "kept_instead": "upload-square"
+      },
+      {
+        "removed": "upload-square",
+        "reason": "identical_content",
+        "kept_instead": "upload-square"
+      },
+      {
+        "removed": "upload-square",
+        "reason": "identical_content",
+        "kept_instead": "upload-square"
+      },
+      {
+        "removed": "upload-square",
+        "reason": "identical_content",
+        "kept_instead": "upload-square"
+      },
+      {
+        "removed": "upload-square",
+        "reason": "identical_content",
+        "kept_instead": "upload-square"
+      },
+      {
+        "removed": "upload-track",
+        "reason": "identical_content",
+        "kept_instead": "upload-track"
+      },
+      {
+        "removed": "upload-track",
+        "reason": "identical_content",
+        "kept_instead": "upload-track"
+      },
+      {
+        "removed": "upload-track",
+        "reason": "identical_content",
+        "kept_instead": "upload-track"
+      },
+      {
+        "removed": "upload-track",
+        "reason": "identical_content",
+        "kept_instead": "upload-track"
+      },
+      {
+        "removed": "upload-track-2",
+        "reason": "identical_content",
+        "kept_instead": "upload-track-2"
+      },
+      {
+        "removed": "upload-track-2",
+        "reason": "identical_content",
+        "kept_instead": "upload-track-2"
+      },
+      {
+        "removed": "upload-track-2",
+        "reason": "identical_content",
+        "kept_instead": "upload-track-2"
+      },
+      {
+        "removed": "upload-track-2",
+        "reason": "identical_content",
+        "kept_instead": "upload-track-2"
+      },
+      {
+        "removed": "upload-twice-square",
+        "reason": "identical_content",
+        "kept_instead": "upload-twice-square"
+      },
+      {
+        "removed": "upload-twice-square",
+        "reason": "identical_content",
+        "kept_instead": "upload-twice-square"
+      },
+      {
+        "removed": "upload-twice-square",
+        "reason": "identical_content",
+        "kept_instead": "upload-twice-square"
+      },
+      {
+        "removed": "upload-twice-square",
+        "reason": "identical_content",
+        "kept_instead": "upload-twice-square"
+      },
+      {
+        "removed": "upload-twice-square",
+        "reason": "identical_content",
+        "kept_instead": "upload-twice-square"
+      },
+      {
+        "removed": "user",
+        "reason": "identical_content",
+        "kept_instead": "user"
+      },
+      {
+        "removed": "user",
+        "reason": "identical_content",
+        "kept_instead": "user"
+      },
+      {
+        "removed": "user",
+        "reason": "identical_content",
+        "kept_instead": "user"
+      },
+      {
+        "removed": "user",
+        "reason": "identical_content",
+        "kept_instead": "user"
+      },
+      {
+        "removed": "user-minus",
+        "reason": "identical_content",
+        "kept_instead": "user-minus"
+      },
+      {
+        "removed": "user-plus",
+        "reason": "identical_content",
+        "kept_instead": "user-plus"
+      },
+      {
+        "removed": "Video",
+        "reason": "identical_content",
+        "kept_instead": "Video"
+      },
+      {
+        "removed": "Video",
+        "reason": "identical_content",
+        "kept_instead": "Video"
+      },
+      {
+        "removed": "Video",
+        "reason": "identical_content",
+        "kept_instead": "Video"
+      },
+      {
+        "removed": "Video Frame",
+        "reason": "identical_content",
+        "kept_instead": "Video Frame"
+      },
+      {
+        "removed": "Video Frame",
+        "reason": "identical_content",
+        "kept_instead": "Video Frame"
+      },
+      {
+        "removed": "Video Frame",
+        "reason": "identical_content",
+        "kept_instead": "Video Frame"
+      },
+      {
+        "removed": "Video Frame",
+        "reason": "identical_content",
+        "kept_instead": "Video Frame"
+      },
+      {
+        "removed": "Video Frame 2",
+        "reason": "identical_content",
+        "kept_instead": "Video Frame 2"
+      },
+      {
+        "removed": "Video Frame 2",
+        "reason": "identical_content",
+        "kept_instead": "Video Frame 2"
+      },
+      {
+        "removed": "Video Frame 2",
+        "reason": "identical_content",
+        "kept_instead": "Video Frame 2"
+      },
+      {
+        "removed": "Video Frame 2",
+        "reason": "identical_content",
+        "kept_instead": "Video Frame 2"
+      },
+      {
+        "removed": "Video Frame Cut",
+        "reason": "identical_content",
+        "kept_instead": "Video Frame Cut"
+      },
+      {
+        "removed": "Video Frame Cut",
+        "reason": "identical_content",
+        "kept_instead": "Video Frame Cut"
+      },
+      {
+        "removed": "Video Frame Cut",
+        "reason": "identical_content",
+        "kept_instead": "Video Frame Cut"
+      },
+      {
+        "removed": "Video Frame Cut",
+        "reason": "identical_content",
+        "kept_instead": "Video Frame Cut"
+      },
+      {
+        "removed": "Video Frame Cut 2",
+        "reason": "identical_content",
+        "kept_instead": "Video Frame Cut 2"
+      },
+      {
+        "removed": "Video Frame Cut 2",
+        "reason": "identical_content",
+        "kept_instead": "Video Frame Cut 2"
+      },
+      {
+        "removed": "Video Frame Cut 2",
+        "reason": "identical_content",
+        "kept_instead": "Video Frame Cut 2"
+      },
+      {
+        "removed": "Video Frame Cut 2",
+        "reason": "identical_content",
+        "kept_instead": "Video Frame Cut 2"
+      },
+      {
+        "removed": "Video Frame Play Horizontal",
+        "reason": "identical_content",
+        "kept_instead": "Video Frame Play Horizontal"
+      },
+      {
+        "removed": "Video Frame Play Horizontal",
+        "reason": "identical_content",
+        "kept_instead": "Video Frame Play Horizontal"
+      },
+      {
+        "removed": "Video Frame Play Horizontal",
+        "reason": "identical_content",
+        "kept_instead": "Video Frame Play Horizontal"
+      },
+      {
+        "removed": "Video Frame Play Vertical",
+        "reason": "identical_content",
+        "kept_instead": "Video Frame Play Vertical"
+      },
+      {
+        "removed": "Video Frame Play Vertical",
+        "reason": "identical_content",
+        "kept_instead": "Video Frame Play Vertical"
+      },
+      {
+        "removed": "Video Frame Play Vertical",
+        "reason": "identical_content",
+        "kept_instead": "Video Frame Play Vertical"
+      },
+      {
+        "removed": "Video Frame Play Vertical",
+        "reason": "identical_content",
+        "kept_instead": "Video Frame Play Vertical"
+      },
+      {
+        "removed": "Video Frame Replace",
+        "reason": "identical_content",
+        "kept_instead": "Video Frame Replace"
+      },
+      {
+        "removed": "Video Frame Replace",
+        "reason": "identical_content",
+        "kept_instead": "Video Frame Replace"
+      },
+      {
+        "removed": "Video Frame Replace",
+        "reason": "identical_content",
+        "kept_instead": "Video Frame Replace"
+      },
+      {
+        "removed": "Video Frame Replace",
+        "reason": "identical_content",
+        "kept_instead": "Video Frame Replace"
+      },
+      {
+        "removed": "Video Library",
+        "reason": "identical_content",
+        "kept_instead": "Video Library"
+      },
+      {
+        "removed": "Video Library",
+        "reason": "identical_content",
+        "kept_instead": "Video Library"
+      },
+      {
+        "removed": "Video Library",
+        "reason": "identical_content",
+        "kept_instead": "Video Library"
+      },
+      {
+        "removed": "Video Library",
+        "reason": "identical_content",
+        "kept_instead": "Video Library"
+      },
+      {
+        "removed": "Weather",
+        "reason": "identical_content",
+        "kept_instead": "Weather"
+      },
+      {
+        "removed": "Weather",
+        "reason": "identical_content",
+        "kept_instead": "Weather"
+      },
+      {
+        "removed": "Weather",
+        "reason": "identical_content",
+        "kept_instead": "Weather"
+      },
+      {
+        "removed": "Weather",
+        "reason": "identical_content",
+        "kept_instead": "Weather"
+      },
+      {
+        "removed": "Weather",
+        "reason": "identical_content",
+        "kept_instead": "Weather"
+      },
+      {
+        "removed": "Weather",
+        "reason": "identical_content",
+        "kept_instead": "Weather"
+      },
+      {
+        "removed": "Weather",
+        "reason": "identical_content",
+        "kept_instead": "Weather"
+      },
+      {
+        "removed": "Weather",
+        "reason": "identical_content",
+        "kept_instead": "Weather"
+      },
+      {
+        "removed": "Weather",
+        "reason": "identical_content",
+        "kept_instead": "Weather"
+      },
+      {
+        "removed": "Weather 2",
+        "reason": "identical_content",
+        "kept_instead": "Weather 2"
+      },
+      {
+        "removed": "Weather Rain",
+        "reason": "identical_content",
+        "kept_instead": "Weather Rain"
+      },
+      {
+        "removed": "Wifi",
+        "reason": "identical_content",
+        "kept_instead": "Wifi"
+      },
+      {
+        "removed": "Wifi",
+        "reason": "identical_content",
+        "kept_instead": "Wifi"
+      },
+      {
+        "removed": "Wifi",
+        "reason": "identical_content",
+        "kept_instead": "Wifi"
+      },
+      {
+        "removed": "Wifi",
+        "reason": "identical_content",
+        "kept_instead": "Wifi"
+      },
+      {
+        "removed": "Wifi",
+        "reason": "identical_content",
+        "kept_instead": "Wifi"
+      },
+      {
+        "removed": "Wifi",
+        "reason": "identical_content",
+        "kept_instead": "Wifi"
+      },
+      {
+        "removed": "Wifi",
+        "reason": "identical_content",
+        "kept_instead": "Wifi"
+      },
+      {
+        "removed": "Wifi",
+        "reason": "identical_content",
+        "kept_instead": "Wifi"
+      },
+      {
+        "removed": "Wifi",
+        "reason": "identical_content",
+        "kept_instead": "Wifi"
+      },
+      {
+        "removed": "Wifi High",
+        "reason": "identical_content",
+        "kept_instead": "Wifi High"
+      },
+      {
+        "removed": "Wifi Low",
+        "reason": "identical_content",
+        "kept_instead": "Wifi Low"
+      },
+      {
+        "removed": "Wifi Low",
+        "reason": "identical_content",
+        "kept_instead": "Wifi Low"
+      },
+      {
+        "removed": "Wifi Medium",
+        "reason": "identical_content",
+        "kept_instead": "Wifi Medium"
+      },
+      {
+        "removed": "Wifi Medium",
+        "reason": "identical_content",
+        "kept_instead": "Wifi Medium"
+      },
+      {
+        "removed": "Wifi Off",
+        "reason": "identical_content",
+        "kept_instead": "Wifi Off"
+      },
+      {
+        "removed": "Wifi Off",
+        "reason": "identical_content",
+        "kept_instead": "Wifi Off"
+      },
+      {
+        "removed": "Wifi Slash",
+        "reason": "identical_content",
+        "kept_instead": "Wifi Slash"
+      }
+    ],
+    "png_removals": []
+  }
+}

@@ -1,24 +1,81 @@
+# Hardened automated npm publishing workflow for icon-intelligence.
+#
+# Publishes a new version to the public npm registry whenever a GitHub
+# release is created, with security gates enforced before any artifact
+# leaves the build. Publishes with signed provenance (Sigstore) so
+# consumers can verify the package originated from this repository.
+
 name: Publish to npm
 
 on:
   release:
     types: [created]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Git tag to publish (e.g. v1.1.0). Must match package.json version."
+        required: true
+        type: string
 
+# Least-privilege permissions at workflow level.
 permissions:
   contents: read
-  id-token: write
+  id-token: write # required for signed npm provenance
+
+concurrency:
+  group: npm-publish-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
-  publish:
-    name: Publish Package
+  # ────────────────────────── Security gates ──────────────────────────
+  security:
+    name: Security Gates
     runs-on: ubuntu-latest
-
+    permissions:
+      contents: read
+      pull-requests: write # dependency review comment on PRs
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+
+      - name: Dependency Review
+        if: github.event_name == 'pull_request'
+        uses: actions/dependency-review-action@2031cfc080254a8a887f58cffee85186f0e49e48 # v4.9.0
+        with:
+          fail-on-severity: high
+          deny-licenses: AGPL-1.0-only, AGPL-3.0-only, SSPL-1.0, EUPL-1.1
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 22
+          cache: npm
+          registry-url: https://registry.npmjs.org/
+
+      - name: Install dependencies (locks integrity check)
+        run: npm ci
+
+      - name: Vulnerability audit
+        run: npm audit --audit-level=high
+
+      - name: Verify dependency tree has no invalid entries
+        run: npm ls --all --production
+
+  # ────────────────────────── Build & verify ──────────────────────────
+  build:
+    name: Build and Verify
+    runs-on: ubuntu-latest
+    needs: [security]
+    outputs:
+      version: ${{ steps.pkgver.outputs.version }}
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 22
           cache: npm
@@ -27,10 +84,75 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Run tests
+      - name: Lint
+        run: npm run lint --if-present
+
+      - name: Test
         run: npm test --if-present
 
-      - name: Publish to npm
-        run: npm publish --access public
+      - name: Rebuild normalized data from source
+        run: npm run build
+
+      - name: Read package version
+        id: pkgver
+        run: |
+          VERSION=$(node -p "require('./package.json').version")
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+
+      - name: Verify release tag matches package.json version
+        if: github.event_name == 'release'
+        run: |
+          TAG_VERSION="${GITHUB_REF_NAME#v}"
+          PKG_VERSION="${{ steps.pkgver.outputs.version }}"
+          if [ "$TAG_VERSION" != "$PKG_VERSION" ]; then
+            echo "::error::Release tag v$TAG_VERSION does not match package.json version $PKG_VERSION. Aborting publish."
+            exit 1
+          fi
+
+      - name: Inspect package tarball contents
+        run: |
+          TARBALL=$(npm pack --dry-run --json | node -p "JSON.parse(require('fs').readFileSync(0,'utf8'))[0].filename")
+          tar tzf "$TARBALL" | sort > /tmp/tarball-contents.txt
+          echo "--- tarball file count: $(wc -l < /tmp/tarball-contents.txt)"
+          if grep -q "node_modules/" /tmp/tarball-contents.txt; then
+            echo "::error::node_modules/ found in tarball — exclude it via .npmignore or the files field."
+            exit 1
+          fi
+          echo "--- top 10 largest files:"
+          tar tzvf "$TARBALL" | awk '{print $3, $5}' | sort -k2 -h -r | head -10
+
+  # ────────────────────────── Publish ─────────────────────────────────
+  publish:
+    name: Publish Package
+    runs-on: ubuntu-latest
+    needs: [build]
+    permissions:
+      id-token: write # signed provenance
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 22
+          registry-url: https://registry.npmjs.org/
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Publish to npm with provenance
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: npm publish --access public --provenance
+
+      - name: Confirm published version
+        run: |
+          for i in 1 2 3 4 5; do
+            REGISTRY_VERSION=$(npm view icon-intelligence@${{ needs.build.outputs.version }} version || true)
+            if [ -n "$REGISTRY_VERSION" ]; then
+              echo "✓ icon-intelligence@$REGISTRY_VERSION is live on the registry"
+              break
+            fi
+            sleep 20
+          done

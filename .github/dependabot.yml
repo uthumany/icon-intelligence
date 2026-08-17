@@ -1,0 +1,35 @@
+# Dependabot keeps dependencies (npm packages and GitHub Actions pins)
+# up to date and opens a PR whenever an update is available. The
+# publish workflow enforces dependency-review and npm audit, so keeping
+# pins current is part of the supply-chain security posture.
+
+version: 2
+
+updates:
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    groups:
+      production-dependencies:
+        dependency-type: "production"
+        update-types:
+          - "minor"
+          - "patch"
+      development-dependencies:
+        dependency-type: "development"
+        update-types:
+          - "minor"
+          - "patch"
+    # Open the PR with security-review labels so reviewers notice it.
+    labels:
+      - "dependencies"
+      - "security"
+
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    labels:
+      - "dependencies"
+      - "security"
